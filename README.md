@@ -14,7 +14,7 @@ Toutes les informations sont regroupées sur votre serveur MQTT, dans la même a
 
 Ce projet n'est ni édité ni soutenu par Ubiquiti. Il utilise l'API interne des consoles (celle de leur interface web), qui n'est pas publique et peut changer à chaque mise à jour.
 
-La documentation détaillée est sur [dknr-domotic.github.io](https://dknr-domotic.github.io/).
+La documentation détaillée est sur [dknr-domotic.github.io](https://dknr-domotic.github.io/sources/unifi/).
 
 
 ## Fonctionnalités
