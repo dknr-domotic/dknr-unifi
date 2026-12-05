@@ -21,7 +21,7 @@ La documentation détaillée est sur [dknr-domotic.github.io](https://dknr-domot
 
 - **Lecture seule** : un compte local dédié, en lecture, suffit sur la console UniFi OS.
 - **Certificat épinglé** : l'empreinte SHA-256 du certificat de chaque console est vérifiée avant tout envoi, rien n'est envoyé à une console qui présente un autre certificat.
-- **Echange de clés post-quantique** : le groupe hybride X25519MLKEM768 est proposé en premier quand Node.js le permet, le groupe réellement utilisé est affiché.
+- **Echange de clés post-quantique** : le groupe hybride X25519MLKEM768 est proposé en premier quand Node.js le permet. Une connexion de test, qui n'autorise que ce groupe, vérifie que chaque console l'accepte (au démarrage, à chaque changement de certificat et une fois par jour) ; le résultat est affiché dans la page **Etat**.
 - **Internet** : état de la connexion internet et latence vues par la passerelle.
 - **Appareils réseau** : passerelle, switchs et bornes Wi-Fi connectés, mise à jour disponible, température.
 - **Présence des téléphones** sur le Wi-Fi, avec délai de départ réglable et réaction immédiate grâce aux événements de la console.
