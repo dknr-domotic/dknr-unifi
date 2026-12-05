@@ -84,7 +84,7 @@ La page **Etat** montre pour chaque console la connexion, l'empreinte du certifi
 
 ### Présence
 
-Dans la page **Présence**, choisissez un appareil parmi ceux connectés, donnez-lui un nom puis cliquez sur **Suivre**. Il devient une entité `presence`, à `1` tant qu'il est connecté et pendant le **délai de départ** qui suit sa déconnexion (600 secondes par défaut, page **Configurer**) : un téléphone en veille coupe souvent son Wi-Fi quelques minutes.
+Dans la page **Présence**, choisissez un appareil parmi ceux connectés, donnez-lui un nom puis cliquez sur **Suivre**. Il devient une entité `presence`, à `1` tant qu'il est actif sur le réseau et pendant le **délai de départ** qui suit sa dernière activité (600 secondes par défaut, 60 au minimum, page **Configurer**) : un téléphone en veille coupe souvent son Wi-Fi quelques minutes.
 
 Un téléphone suivi doit garder la même adresse MAC : sur iPhone, réglez **Adresse Wi-Fi privée** sur *Fixe* (et non *Rotative*) pour votre réseau, sur Android gardez une adresse MAC aléatoire par réseau, pas changeante.
 
