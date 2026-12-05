@@ -1,0 +1,3343 @@
+[
+    {
+        "id": "4c2feff02c9aebaa",
+        "type": "tab",
+        "label": "common",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "48135a54600713e8",
+        "type": "tab",
+        "label": "custom",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "bd90043835651de6",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - home uri",
+        "style": {
+            "fill": "#ff0000",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "be68f32eed43e834",
+            "2704252b42b3faaf"
+        ],
+        "x": 94,
+        "y": 399,
+        "w": 332,
+        "h": 82
+    },
+    {
+        "id": "f734a4fcce4a0802",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - boot",
+        "style": {
+            "fill": "#ff0000",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "d536608ecbe6516c",
+            "b05b1e32988eccf3",
+            "0744af34f2373571",
+            "47f04f56e95961a5",
+            "def7f23476f92a9e",
+            "34e54b81fe18b33f",
+            "d0ee4b417bfa2bb7"
+        ],
+        "x": 94,
+        "y": 159,
+        "w": 1242,
+        "h": 82
+    },
+    {
+        "id": "87038dcf749d44c6",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - icon uri",
+        "style": {
+            "fill": "#ff0000",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "31368f26faeeeec5",
+            "066905a23ee18843",
+            "9f90cc93644f80c4",
+            "a49cdba72413a587",
+            "9ba5455a5674c8a7"
+        ],
+        "x": 94,
+        "y": 279,
+        "w": 852,
+        "h": 82
+    },
+    {
+        "id": "ced6b0d6d8aa764d",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - mqtt",
+        "style": {
+            "fill": "#ff0000",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "05b0c0afa2f55df1",
+            "b18dc51cbf75cc24",
+            "4ca2b0783078bb87",
+            "99def6db6b13ba9c",
+            "30335bf1ac7b99bc",
+            "25ce94531dd6fbe4",
+            "d5bdaec879cbd196",
+            "02dccf8f780a61d9",
+            "49a4236523d8a934",
+            "a1d10f8fd619dadc",
+            "5e44f2b456ed1b3c",
+            "c785f0af51f2408b",
+            "6f592e201fd6e678",
+            "6d0a959251011a02"
+        ],
+        "x": 104,
+        "y": 519,
+        "w": 612,
+        "h": 202
+    },
+    {
+        "id": "6f2c0bf97f866aa6",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - error",
+        "style": {
+            "fill": "#6f2fa0",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "fc147ee782462bbe",
+            "8b870d19217142fa",
+            "9f55bfd681e97786"
+        ],
+        "x": 104,
+        "y": 759,
+        "w": 482,
+        "h": 82
+    },
+    {
+        "id": "94ca764ef2760841",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - ui",
+        "style": {
+            "fill": "#6f2fa0",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "08a5cf610c97d769",
+            "7adf1bcdd6df3b31",
+            "8760610a1e45ffab",
+            "5f28408f430feddf",
+            "3681864d9f417484",
+            "ddab942f6d49a661",
+            "d3965b3ecbc6aae9",
+            "300df28f3025dc33",
+            "0154b8f75648b065",
+            "e453d1f77363ac46"
+        ],
+        "x": 104,
+        "y": 879,
+        "w": 1112,
+        "h": 182
+    },
+    {
+        "id": "9f3c5b4c8836214c",
+        "type": "group",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - mqtt - form",
+        "style": {
+            "fill": "#6f2fa0",
+            "fill-opacity": "0.05",
+            "label": true
+        },
+        "nodes": [
+            "269fe06d582be842",
+            "913d3318a27c57f9",
+            "8b76a374e82e1255",
+            "094401b4b908ed63",
+            "901bc3883a87d865",
+            "ca5c502dcbc1ee15"
+        ],
+        "x": 104,
+        "y": 1099,
+        "w": 892,
+        "h": 82
+    },
+    {
+        "id": "df7710b4b2c4e55b",
+        "type": "ui-base",
+        "name": "Tableau de bord",
+        "path": "/dashboard",
+        "appIcon": "/icon.png",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "none",
+        "navigationStyle": "none",
+        "titleBarStyle": "hidden",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "877e716e64a22cf1",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "4c116fe2697e0aa9",
+        "type": "ui-group",
+        "name": "Configurer",
+        "page": "887b3087f3dda2eb",
+        "width": "3",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "2c5e094fee5ae877",
+        "type": "mqtt-broker",
+        "name": "MQTT",
+        "broker": "",
+        "port": "1883",
+        "clientid": "dkunifi",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "be68f32eed43e834",
+        "type": "http in",
+        "z": "4c2feff02c9aebaa",
+        "g": "bd90043835651de6",
+        "name": "",
+        "url": "/",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 170,
+        "y": 440,
+        "wires": [
+            [
+                "2704252b42b3faaf"
+            ]
+        ]
+    },
+    {
+        "id": "2704252b42b3faaf",
+        "type": "http response",
+        "z": "4c2feff02c9aebaa",
+        "g": "bd90043835651de6",
+        "name": "",
+        "statusCode": "307",
+        "headers": {
+            "Location": "/dashboard"
+        },
+        "x": 340,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "d536608ecbe6516c",
+        "type": "inject",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "boot",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "{}",
+        "payloadType": "jsonata",
+        "x": 190,
+        "y": 200,
+        "wires": [
+            [
+                "b05b1e32988eccf3"
+            ]
+        ]
+    },
+    {
+        "id": "b05b1e32988eccf3",
+        "type": "link call",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "",
+        "links": [
+            "4df61c08c091eb2d"
+        ],
+        "linkType": "static",
+        "timeout": "30",
+        "x": 390,
+        "y": 200,
+        "wires": [
+            [
+                "0744af34f2373571"
+            ]
+        ]
+    },
+    {
+        "id": "0744af34f2373571",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "check",
+        "func": "if (typeof msg.payload !== 'object' ||\n    typeof msg.payload.hmi !== 'object' ||\n    typeof msg.payload.project !== 'string'\n) {\n    return;\n}\n\nmsg.filename = '/data/projects/' + msg.payload.project + '/package.json'\n\nmsg.payload.app = {\n    'title': 'DKNR',\n    'version' : '0.0',\n    'git': '',\n    'mdi': ''\n}\n\nglobal.set('describe', msg.payload, 'memoryOnly');\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 200,
+        "wires": [
+            [
+                "47f04f56e95961a5"
+            ]
+        ]
+    },
+    {
+        "id": "47f04f56e95961a5",
+        "type": "file in",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "read project",
+        "filename": "filename",
+        "filenameType": "msg",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 790,
+        "y": 200,
+        "wires": [
+            [
+                "def7f23476f92a9e"
+            ]
+        ]
+    },
+    {
+        "id": "def7f23476f92a9e",
+        "type": "json",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 990,
+        "y": 200,
+        "wires": [
+            [
+                "34e54b81fe18b33f"
+            ]
+        ]
+    },
+    {
+        "id": "34e54b81fe18b33f",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "app",
+        "func": "delete msg.filename;\n\nif (typeof global.get('describe', 'memoryOnly') !== 'object') {\n    global.set('describe', { }, 'memoryOnly')\n}\n\nlet describe = global.get('describe', 'memoryOnly');\n\nif (typeof msg.payload === 'object') {\n    describe.app = {\n        'title': msg.payload.description.slice(5) || '',\n        'version' : msg.payload.version || '',\n        'git': msg.payload.name || '',\n        'mdi': 'router-network'\n    };\n}\n\ndescribe.mqtt = {\n    'host': '',\n    'port': 1883,\n    'username': '',\n    'password': '',\n    'topic': 'dknr',\n    'enabled': false,\n    'homeassistant': 'homeassistant',\n    'interval': 30,\n    'departure': 600,\n    'nas_interval': 300,\n    'lang': 'fr'\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1170,
+        "y": 200,
+        "wires": [
+            [
+                "d0ee4b417bfa2bb7"
+            ]
+        ]
+    },
+    {
+        "id": "d0ee4b417bfa2bb7",
+        "type": "link out",
+        "z": "4c2feff02c9aebaa",
+        "g": "f734a4fcce4a0802",
+        "name": "common - boot",
+        "mode": "link",
+        "links": [
+            "05b0c0afa2f55df1",
+            "269fe06d582be842",
+            "42ae67c19e3e3682",
+            "077fb23eafda84ad"
+        ],
+        "x": 1295,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "31368f26faeeeec5",
+        "type": "http in",
+        "z": "4c2feff02c9aebaa",
+        "g": "87038dcf749d44c6",
+        "name": "",
+        "url": "/icon.png",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 190,
+        "y": 320,
+        "wires": [
+            [
+                "066905a23ee18843"
+            ]
+        ]
+    },
+    {
+        "id": "066905a23ee18843",
+        "type": "change",
+        "z": "4c2feff02c9aebaa",
+        "g": "87038dcf749d44c6",
+        "name": "file",
+        "rules": [
+            {
+                "t": "set",
+                "p": "filename",
+                "pt": "msg",
+                "to": "'/data/admin.png'",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 370,
+        "y": 320,
+        "wires": [
+            [
+                "9f90cc93644f80c4"
+            ]
+        ]
+    },
+    {
+        "id": "9f90cc93644f80c4",
+        "type": "file in",
+        "z": "4c2feff02c9aebaa",
+        "g": "87038dcf749d44c6",
+        "name": "icon",
+        "filename": "filename",
+        "filenameType": "msg",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 530,
+        "y": 320,
+        "wires": [
+            [
+                "a49cdba72413a587"
+            ]
+        ]
+    },
+    {
+        "id": "a49cdba72413a587",
+        "type": "change",
+        "z": "4c2feff02c9aebaa",
+        "g": "87038dcf749d44c6",
+        "name": "response",
+        "rules": [
+            {
+                "t": "set",
+                "p": "statusCode",
+                "pt": "msg",
+                "to": "200",
+                "tot": "num"
+            },
+            {
+                "t": "set",
+                "p": "buffersize",
+                "pt": "msg",
+                "to": "msg.payload.length",
+                "tot": "jsonata"
+            },
+            {
+                "t": "set",
+                "p": "headers",
+                "pt": "msg",
+                "to": "{\t    'Content-Type':'image/png',\t    'Content-Length':msg.buffersize,\t    'Connection':'close'\t}",
+                "tot": "jsonata"
+            },
+            {
+                "t": "delete",
+                "p": "filename",
+                "pt": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 700,
+        "y": 320,
+        "wires": [
+            [
+                "9ba5455a5674c8a7"
+            ]
+        ]
+    },
+    {
+        "id": "9ba5455a5674c8a7",
+        "type": "http response",
+        "z": "4c2feff02c9aebaa",
+        "g": "87038dcf749d44c6",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 870,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "05b0c0afa2f55df1",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "common - mqtt - settings",
+        "links": [
+            "d0ee4b417bfa2bb7",
+            "ca5c502dcbc1ee15"
+        ],
+        "x": 145,
+        "y": 560,
+        "wires": [
+            [
+                "b18dc51cbf75cc24",
+                "99def6db6b13ba9c",
+                "5e44f2b456ed1b3c"
+            ]
+        ]
+    },
+    {
+        "id": "a1d10f8fd619dadc",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - boot - announce",
+        "links": [
+            "fa39b12876c3e005"
+        ],
+        "x": 145,
+        "y": 620,
+        "wires": [
+            [
+                "5e44f2b456ed1b3c"
+            ]
+        ],
+        "g": "ced6b0d6d8aa764d"
+    },
+    {
+        "id": "6f592e201fd6e678",
+        "type": "inject",
+        "z": "4c2feff02c9aebaa",
+        "name": "boot announce",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "boot",
+        "payloadType": "str",
+        "x": 265,
+        "y": 660,
+        "wires": [
+            [
+                "5e44f2b456ed1b3c"
+            ]
+        ],
+        "g": "ced6b0d6d8aa764d"
+    },
+    {
+        "id": "6d0a959251011a02",
+        "type": "status",
+        "z": "4c2feff02c9aebaa",
+        "name": "boot mqtt",
+        "scope": [
+            "4ca2b0783078bb87"
+        ],
+        "x": 265,
+        "y": 700,
+        "wires": [
+            [
+                "5e44f2b456ed1b3c"
+            ]
+        ],
+        "g": "ced6b0d6d8aa764d"
+    },
+    {
+        "id": "5e44f2b456ed1b3c",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "name": "boot",
+        "func": "// Startup announcement: <topic> / data / boot / <source> = 1 while the startup pile is sent, then 0\n// (DKNR Domotic does not let repeated values and remote buttons of a starting source trigger scenes)\n// - start: Node-RED start, MQTT connected (status of the MQTT out node), MQTT settings applied\n//   (MQTT form saved) or msg.payload = 'start'\n//   (published at once, and again 3 s later in case the MQTT connection was not open yet)\n// - end: msg.payload = 'done' (startup pile sent, 5 s later to let the queues empty),\n//   or at the latest MAX after the start\nconst SOURCE = 'unifi';\nconst MAX = 60000;\nconst GRACE = 5000;\n\nfunction publish(value) {\n    const mqtt = global.get('mqtt', 'default') || {};\n    if (!mqtt.enabled || typeof mqtt.topic !== 'string' || mqtt.topic === '') {\n\n        return;\n    }\n    node.send({\n        'topic': [mqtt.topic, 'data', 'boot', SOURCE].join('/'),\n        'payload': value,\n        'qos': 0,\n        'retain': false\n    });\n    node.status({ 'fill': value ? 'yellow' : 'green', 'shape': 'dot', 'text': value ? 'démarrage' : 'démarré' });\n}\n\nfunction end(delay) {\n    let state = context.get('boot', 'memoryOnly') || {};\n    clearTimeout(state.timer);\n    state.timer = setTimeout(() => {\n        let s = context.get('boot', 'memoryOnly') || {};\n        s.on = false;\n        context.set('boot', s, 'memoryOnly');\n        publish(0);\n    }, delay);\n    context.set('boot', state, 'memoryOnly');\n}\n\n// MQTT connection status (status node of the MQTT out node): announced once connected\nif (typeof msg.status === 'object' && msg.status !== null) {\n    if (msg.status.fill !== 'green') {\n\n        return null;\n    }\n}\n\nlet state = context.get('boot', 'memoryOnly') || {};\n\nif (msg.payload === 'done') {\n    if (state.on === true) {\n        end(GRACE);\n    }\n\n    return null;\n}\n\nstate.on = true;\ncontext.set('boot', state, 'memoryOnly');\npublish(1);\nsetTimeout(() => publish(1), 3000);\nend(MAX);\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 465,
+        "y": 620,
+        "wires": [
+            [
+                "c785f0af51f2408b"
+            ]
+        ],
+        "g": "ced6b0d6d8aa764d"
+    },
+    {
+        "id": "c785f0af51f2408b",
+        "type": "link out",
+        "z": "4c2feff02c9aebaa",
+        "name": "common - boot - mqtt",
+        "mode": "link",
+        "links": [
+            "d5bdaec879cbd196"
+        ],
+        "x": 665,
+        "y": 620,
+        "wires": [],
+        "g": "ced6b0d6d8aa764d"
+    },
+    {
+        "id": "b18dc51cbf75cc24",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "check",
+        "func": "msg.broker = {};\n\nlet mqtt = global.get('mqtt', 'default');\nif (typeof mqtt == 'object' && mqtt.enabled == true) {\n    if (mqtt.host.length > 0\n        && mqtt.port > 0\n        && mqtt.topic.length > 0\n    ) {\n        msg.broker.broker = mqtt.host;\n        msg.broker.port = mqtt.port;\n        if (mqtt.username.length > 0 && mqtt.password.length > 0) {\n            msg.broker.username = mqtt.username;\n            msg.broker.password = mqtt.password;\n        }\n\n        msg.broker.force = true;\n        msg.action = 'connect';\n        node.status({fill:\"green\",shape:\"ring\",text:\"settings ok\"});\n\n        return msg;\n    } else {\n        global.set('mqtt[\"enabled\"]', false, 'default');\n        node.status({ fill: \"red\", shape: \"ring\", text: \"settings ko\" });\n    }\n}\n\nmsg.action = 'disconnect';\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 620,
+        "wires": [
+            [
+                "4ca2b0783078bb87"
+            ]
+        ]
+    },
+    {
+        "id": "4ca2b0783078bb87",
+        "type": "mqtt out",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "mqtt",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "2c5e094fee5ae877",
+        "x": 450,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "99def6db6b13ba9c",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "check",
+        "func": "// Subscribe to DKNR commands topic\n\nmsg.broker = {};\n\nconst mqtt = global.get('mqtt', 'default');\nconst source = 'unifi';\n\nif (typeof mqtt == 'object' && mqtt.enabled == true) {\n    if (mqtt.host.length > 0\n        && mqtt.port > 0\n        && mqtt.topic.length > 0\n    ) {\n        msg.broker.broker = mqtt.host;\n        msg.broker.port = mqtt.port;\n        if (mqtt.username.length > 0 && mqtt.password.length > 0) {\n            msg.broker.username = mqtt.username;\n            msg.broker.password = mqtt.password;\n        }\n\n        msg.broker.force = true;\n        msg.action = 'connect';\n        node.status({fill:\"green\",shape:\"ring\",text:\"settings ok\"});\n\n        node.send(RED.util.cloneMessage(msg));\n\n        delete msg.broker;\n        msg.action = 'subscribe';\n        msg.payload = '';\n\n        // DKNR commands: topic / set / unifi / id / entity\n        msg.topic = [mqtt.topic, 'set', source, '#'].join('/');\n        node.send(RED.util.cloneMessage(msg));\n\n    } else {\n        global.set('mqtt.enabled', false, 'default');\n        node.status({ fill: 'red', shape: 'ring', text: 'settings ko' });\n    }\n} else {\n    msg.action = 'disconnect';\n\n    node.send(msg);\n}\n\nreturn;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 560,
+        "wires": [
+            [
+                "30335bf1ac7b99bc"
+            ]
+        ]
+    },
+    {
+        "id": "30335bf1ac7b99bc",
+        "type": "mqtt in",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "mqtt in",
+        "topic": "",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "2c5e094fee5ae877",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 1,
+        "x": 450,
+        "y": 560,
+        "wires": [
+            [
+                "25ce94531dd6fbe4"
+            ]
+        ]
+    },
+    {
+        "id": "25ce94531dd6fbe4",
+        "type": "link out",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "common - mqtt - receive",
+        "mode": "link",
+        "links": [
+            "95ea60fe773e266c"
+        ],
+        "x": 675,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "d5bdaec879cbd196",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "common - mqtt - send",
+        "links": [
+            "e3bf3fdd364dd194",
+            "eed88956dce2fb67",
+            "98583b238bfb617c",
+            "c785f0af51f2408b"
+        ],
+        "x": 145,
+        "y": 680,
+        "wires": [
+            [
+                "02dccf8f780a61d9"
+            ]
+        ]
+    },
+    {
+        "id": "02dccf8f780a61d9",
+        "type": "switch",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "enabled",
+        "property": "mqtt.enabled",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 1,
+        "x": 280,
+        "y": 680,
+        "wires": [
+            [
+                "4ca2b0783078bb87",
+                "49a4236523d8a934"
+            ]
+        ]
+    },
+    {
+        "id": "49a4236523d8a934",
+        "type": "debug",
+        "z": "4c2feff02c9aebaa",
+        "g": "ced6b0d6d8aa764d",
+        "name": "common - mqtt",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "fc147ee782462bbe",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "g": "6f2c0bf97f866aa6",
+        "name": "common - error",
+        "links": [
+            "d5e2ed00e3b4d9ea",
+            "d2d52ac80369e7b7"
+        ],
+        "x": 145,
+        "y": 800,
+        "wires": [
+            [
+                "8b870d19217142fa"
+            ]
+        ]
+    },
+    {
+        "id": "8b870d19217142fa",
+        "type": "switch",
+        "z": "4c2feff02c9aebaa",
+        "g": "6f2c0bf97f866aa6",
+        "name": "empty",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "nempty"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 1,
+        "x": 270,
+        "y": 800,
+        "wires": [
+            [
+                "9f55bfd681e97786"
+            ]
+        ]
+    },
+    {
+        "id": "9f55bfd681e97786",
+        "type": "ui-notification",
+        "z": "4c2feff02c9aebaa",
+        "g": "6f2c0bf97f866aa6",
+        "ui": "df7710b4b2c4e55b",
+        "position": "top center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "common - error",
+        "x": 480,
+        "y": 800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "08a5cf610c97d769",
+        "type": "ui-template",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "group": "",
+        "page": "",
+        "ui": "df7710b4b2c4e55b",
+        "name": "common - ui - style",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": ".v-card .remove,\n.v-card-text .remove {\n    display: none !important;\n    visibility: hidden;\n    color: transparent !important;\n}\n\n.v-table__wrapper table thead {\n    display: none !important;\n}\ntbody td[data-column-key=lbl] {\n    font-weight: bold !important;\n}\n\n.v-tab-item--selected {\n    color: #0094ce !important;\n}\n\n.v-main {\n    padding-bottom: 2em;\n}\n#app-bar-actions img {\n    margin-right: 20px;\n}\n.ui-title span {\n    font-size: 1.4rem !important;\n    font-weight: normal !important;\n    padding: 0;\n    color: #0094ce;\n}\n\n.nrdb-ui-group {\n    border-radius: 4px;\n    box-shadow: 3px 2px 2px rgba(0, 55, 77, 0.25);\n}\n.oe_nav {\n    background: rgb(var(--v-theme-navigation-background));\n}\n#oe_header {\n    border: none;\n    padding-left: 1em;\n    background: rgb(var(--v-theme-navigation-background));\n}\n.v-application {\n    border-top: 1px solid #CCCCCC;\n    margin-top: -1px;\n}\n.nrdb-ui-gauge-tile-floating-label {\n    margin-top: -5px;\n    font-size: 0.75em !important;\n}\n.nrdb-ui-gauge-tile label:after {\n    content: '°C';\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "site:style",
+        "className": "",
+        "x": 310,
+        "y": 920,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7adf1bcdd6df3b31",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "common - ui - custom",
+        "links": [
+            "ab9cd418038cefb2"
+        ],
+        "x": 145,
+        "y": 960,
+        "wires": [
+            [
+                "8760610a1e45ffab",
+                "0154b8f75648b065"
+            ]
+        ]
+    },
+    {
+        "id": "8760610a1e45ffab",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "tab",
+        "func": "if (msg.payload !== '' && typeof global.get('describe.hmi[\"' + msg.payload + '\"]', 'memoryOnly') === 'string') {\n    msg.tab = msg.payload;\n    msg.name = global.get('describe.hmi[\"' + msg.payload + '\"]', 'memoryOnly');\n    msg.payload = 'change';\n\n    return msg;\n}\n\nreturn;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 960,
+        "wires": [
+            [
+                "5f28408f430feddf"
+            ]
+        ]
+    },
+    {
+        "id": "5f28408f430feddf",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "action",
+        "func": "// on unwanted state, stop here\nif (msg.payload.match((new RegExp('^(connect|change|lost)$'))) === null) {\n    return;\n}\n\n// on connect or lost connection, go to auth page\nif (msg.payload === 'connect' || msg.payload === 'lost') {\n    msg.payload = global.get('describe.app.hmi', 'memoryOnly');;\n\n    return [null, msg];\n}\n\n// ui main\nmsg.version = global.get('describe.app.version', 'memoryOnly');\nmsg.title = global.get('describe.app.title', 'memoryOnly');\nmsg.full = msg.title + ' v' + msg.version;\nmsg.git = \"https://github.com/dknr-domotic/\" + global.get('describe.app.git', 'memoryOnly');\nmsg.lang = 'FR-fr';\n\n// ui menu\nmsg.menus = {};\nmsg.titles = {};\nmsg.payload = {\n    'pages': {\n        'show': [],\n        'hide': []\n    }\n};\nlet s =0;\nlet pages = global.get('describe.hmi', 'memoryOnly') || {};\nfor (const tab in pages) {\n    msg.menus[tab] = true;\n    msg.titles[tab] = pages[tab];\n    msg.payload.pages.show[s++] = tab;\n\n    if (tab === msg.tab) {\n        msg.title = msg.title + ' - ' + pages[tab];\n    }\n}\n\nreturn [msg, null];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 1020,
+        "wires": [
+            [
+                "3681864d9f417484",
+                "d3965b3ecbc6aae9"
+            ],
+            [
+                "0154b8f75648b065"
+            ]
+        ]
+    },
+    {
+        "id": "3681864d9f417484",
+        "type": "delay",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "50ms",
+        "pauseType": "delay",
+        "timeout": "50",
+        "timeoutUnits": "milliseconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 1050,
+        "y": 1020,
+        "wires": [
+            [
+                "ddab942f6d49a661"
+            ]
+        ]
+    },
+    {
+        "id": "ddab942f6d49a661",
+        "type": "link out",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "common - ui - control",
+        "mode": "link",
+        "links": [
+            "269fe06d582be842",
+            "42ae67c19e3e3682",
+            "077fb23eafda84ad"
+        ],
+        "x": 1175,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "d3965b3ecbc6aae9",
+        "type": "link out",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "common - ui - custom",
+        "mode": "link",
+        "links": [
+            "70ec9d97a8404d3b"
+        ],
+        "x": 1015,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "300df28f3025dc33",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "common - ui - control",
+        "links": [],
+        "x": 145,
+        "y": 1020,
+        "wires": [
+            [
+                "0154b8f75648b065"
+            ]
+        ]
+    },
+    {
+        "id": "0154b8f75648b065",
+        "type": "ui-control",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "common - ui - control",
+        "ui": "df7710b4b2c4e55b",
+        "events": "all",
+        "x": 320,
+        "y": 1020,
+        "wires": [
+            [
+                "e453d1f77363ac46"
+            ]
+        ]
+    },
+    {
+        "id": "e453d1f77363ac46",
+        "type": "change",
+        "z": "4c2feff02c9aebaa",
+        "g": "94ca764ef2760841",
+        "name": "payload",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "name",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 540,
+        "y": 1020,
+        "wires": [
+            [
+                "8760610a1e45ffab"
+            ]
+        ]
+    },
+    {
+        "id": "269fe06d582be842",
+        "type": "link in",
+        "z": "4c2feff02c9aebaa",
+        "g": "9f3c5b4c8836214c",
+        "name": "common - mqtt - form",
+        "links": [
+            "d0ee4b417bfa2bb7",
+            "ddab942f6d49a661",
+            "ca5c502dcbc1ee15"
+        ],
+        "x": 145,
+        "y": 1140,
+        "wires": [
+            [
+                "913d3318a27c57f9"
+            ]
+        ]
+    },
+    {
+        "id": "913d3318a27c57f9",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "9f3c5b4c8836214c",
+        "name": "data",
+        "func": "msg.payload = { ...(global.get('describe.mqtt', 'memoryOnly') || { }), ...(global.get('mqtt', 'default') || { }) };\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 1140,
+        "wires": [
+            [
+                "8b76a374e82e1255"
+            ]
+        ]
+    },
+    {
+        "id": "8b76a374e82e1255",
+        "type": "ui-form",
+        "z": "4c2feff02c9aebaa",
+        "g": "9f3c5b4c8836214c",
+        "name": "ui - mqtt - form",
+        "group": "4c116fe2697e0aa9",
+        "label": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Adresse IP du broker",
+                "key": "host",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Port",
+                "key": "port",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Topic",
+                "key": "topic",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Utilisateur",
+                "key": "username",
+                "type": "text",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Mot de passe",
+                "key": "password",
+                "type": "password",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Home Assistant Discovery topic",
+                "key": "homeassistant",
+                "type": "text",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Langue des options",
+                "key": "lang",
+                "type": "dropdown",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Intervalle de lecture du réseau (secondes, 10 minimum)",
+                "key": "interval",
+                "type": "number",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Délai de départ des téléphones (secondes)",
+                "key": "departure",
+                "type": "number",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Intervalle de lecture du NAS (secondes, 60 minimum)",
+                "key": "nas_interval",
+                "type": "number",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Activation",
+                "key": "enabled",
+                "type": "checkbox",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "host": "",
+            "port": "",
+            "topic": "",
+            "username": "",
+            "password": "",
+            "homeassistant": "",
+            "enabled": false,
+            "lang": "fr",
+            "interval": 30,
+            "departure": 600,
+            "nas_interval": 300
+        },
+        "submit": "Enregistrer",
+        "cancel": "",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [
+            {
+                "dropdown": "lang",
+                "value": "fr",
+                "label": "Français"
+            },
+            {
+                "dropdown": "lang",
+                "value": "en",
+                "label": "English"
+            }
+        ],
+        "x": 460,
+        "y": 1140,
+        "wires": [
+            [
+                "094401b4b908ed63"
+            ]
+        ]
+    },
+    {
+        "id": "094401b4b908ed63",
+        "type": "function",
+        "z": "4c2feff02c9aebaa",
+        "g": "9f3c5b4c8836214c",
+        "name": "data",
+        "func": "global.set('mqtt', msg.payload, 'default');\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 1140,
+        "wires": [
+            [
+                "901bc3883a87d865"
+            ]
+        ]
+    },
+    {
+        "id": "901bc3883a87d865",
+        "type": "delay",
+        "z": "4c2feff02c9aebaa",
+        "g": "9f3c5b4c8836214c",
+        "name": "50ms",
+        "pauseType": "delay",
+        "timeout": "50",
+        "timeoutUnits": "milliseconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 810,
+        "y": 1140,
+        "wires": [
+            [
+                "ca5c502dcbc1ee15"
+            ]
+        ]
+    },
+    {
+        "id": "ca5c502dcbc1ee15",
+        "type": "link out",
+        "z": "4c2feff02c9aebaa",
+        "g": "9f3c5b4c8836214c",
+        "name": "common - mqtt - form",
+        "mode": "link",
+        "links": [
+            "05b0c0afa2f55df1",
+            "269fe06d582be842",
+            "b898845c38151a25"
+        ],
+        "x": 955,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "f89655b525aee8cd",
+        "type": "ui-page",
+        "name": "detail",
+        "ui": "df7710b4b2c4e55b",
+        "path": "/",
+        "icon": "router-network",
+        "layout": "notebook",
+        "theme": "877e716e64a22cf1",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "7f2267b6534edf2c",
+        "type": "ui-page",
+        "name": "presence",
+        "ui": "df7710b4b2c4e55b",
+        "path": "/presence",
+        "icon": "cellphone-wireless",
+        "layout": "notebook",
+        "theme": "877e716e64a22cf1",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "887b3087f3dda2eb",
+        "type": "ui-page",
+        "name": "mqtt",
+        "ui": "df7710b4b2c4e55b",
+        "path": "/mqtt",
+        "icon": "cog",
+        "layout": "notebook",
+        "theme": "877e716e64a22cf1",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "b09d9ef9b02ee744",
+        "type": "ui-group",
+        "name": "Etat",
+        "page": "f89655b525aee8cd",
+        "width": "9",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "d48047d8e65476e7",
+        "type": "ui-group",
+        "name": "Suivre un téléphone",
+        "page": "7f2267b6534edf2c",
+        "width": "4",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "d08cb4af5491edeb",
+        "type": "ui-group",
+        "name": "Téléphones suivis",
+        "page": "7f2267b6534edf2c",
+        "width": "5",
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "c1a1db2363395a95",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - describe",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "4df61c08c091eb2d",
+            "88eb6feb224d6615",
+            "1b3ba7ef83dc9879"
+        ],
+        "x": 34,
+        "y": 41,
+        "w": 592,
+        "h": 82
+    },
+    {
+        "id": "3aee2df5afef1111",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - menu",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "70ec9d97a8404d3b",
+            "e0782a4454b3abda",
+            "ab9cd418038cefb2"
+        ],
+        "x": 34,
+        "y": 141,
+        "w": 592,
+        "h": 82
+    },
+    {
+        "id": "658262ac6e501c55",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "unifi - lib",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "d43dca60b6f4e632"
+        ],
+        "x": 94,
+        "y": 241,
+        "w": 212,
+        "h": 82
+    },
+    {
+        "id": "22a18201d679e96a",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - network",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "721cf00ebed81a5a",
+            "f8d6693c91f38b82",
+            "b0d564914013ed0e",
+            "24722c77494a1e71",
+            "ba6a0db493644329",
+            "4ed7d45ceece32b6",
+            "3c50468eac9df25b"
+        ],
+        "x": 44,
+        "y": 301,
+        "w": 632,
+        "h": 222
+    },
+    {
+        "id": "36072f9c8a949492",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - network - events",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "16691ca85d80912f",
+            "8a58bd633924f02f",
+            "0a23ab10b5b5f9ef"
+        ],
+        "x": 44,
+        "y": 481,
+        "w": 632,
+        "h": 82
+    },
+    {
+        "id": "a7ceb76a6de3ee3e",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - protect",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "b3928aee22285e3c",
+            "b0a404aefde58a29",
+            "fd2eca0362830a8b",
+            "96497b4602d7415f",
+            "805a08dcda3d6149"
+        ],
+        "x": 44,
+        "y": 541,
+        "w": 632,
+        "h": 162
+    },
+    {
+        "id": "12f898fc7821d5cb",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - nas",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "5b8aad47fb4cef66",
+            "466295e3b54b32b3",
+            "9cf40334760a2714",
+            "9c83061094a6a338",
+            "ae3fb5d937433084"
+        ],
+        "x": 44,
+        "y": 681,
+        "w": 632,
+        "h": 162
+    },
+    {
+        "id": "de00370d816da60d",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - fault",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "c75db5720267c926",
+            "88e6096b00da20bf",
+            "fe690cb0c63b3c74",
+            "ca10983ec4c61d42"
+        ],
+        "x": 44,
+        "y": 841,
+        "w": 632,
+        "h": 122
+    },
+    {
+        "id": "95606d2bf59d844b",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - boot",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "e8ff24371aabefee",
+            "cd0326d9dc1cb062",
+            "fa39b12876c3e005"
+        ],
+        "x": 44,
+        "y": 961,
+        "w": 632,
+        "h": 82
+    },
+    {
+        "id": "739fc41d720e44bd",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - publish",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "9d3c7fa717e2c2f5",
+            "145c7fb0bd7366db",
+            "eed88956dce2fb67"
+        ],
+        "x": 44,
+        "y": 1061,
+        "w": 632,
+        "h": 82
+    },
+    {
+        "id": "20d8ece21de22d70",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - discovery",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "b898845c38151a25",
+            "c23ed6dd954a279a",
+            "dfb0916bb4ebb2e3",
+            "416dae92a8daa0ed",
+            "e3bf3fdd364dd194"
+        ],
+        "x": 44,
+        "y": 1161,
+        "w": 742,
+        "h": 132
+    },
+    {
+        "id": "f0c1b8fe331b816d",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "reset",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "abc3e6e02ff4c354",
+            "d51bc5642ef9aaf5"
+        ],
+        "x": 44,
+        "y": 1261,
+        "w": 422,
+        "h": 82
+    },
+    {
+        "id": "efed8836e34038a7",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - port - in",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "95ea60fe773e266c",
+            "613c54e8177df59d",
+            "8e2e8d766a762e16"
+        ],
+        "x": 44,
+        "y": 1361,
+        "w": 632,
+        "h": 82
+    },
+    {
+        "id": "311bca3e5f56b0bd",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - detail",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "42ae67c19e3e3682",
+            "b0b1675239852644",
+            "177fbc605a1dad04",
+            "73cab565377b656a",
+            "f18638a379153919",
+            "83cf71b4e159e101",
+            "b235fed1d99e5405",
+            "d5e2ed00e3b4d9ea"
+        ],
+        "x": 44,
+        "y": 1481,
+        "w": 622,
+        "h": 182
+    },
+    {
+        "id": "56bd7043948dc9d2",
+        "type": "group",
+        "z": "48135a54600713e8",
+        "name": "custom - presence",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "077fb23eafda84ad",
+            "21fce6cfa02b865d",
+            "4ed2183697c8b71b",
+            "5e29807221b73e64",
+            "2f4349517847c2ae",
+            "f0c50debf3797a1b",
+            "71c0fd802c63f68b",
+            "d6cba54a2e64ee98",
+            "f2fe766934f1d6e9",
+            "3f2d9fa4e9b873e7",
+            "72a7a3a9f445356d",
+            "4b6e982b7fcbcf46",
+            "e1f5a2f34ef15cd8",
+            "98583b238bfb617c",
+            "d2d52ac80369e7b7"
+        ],
+        "x": 44,
+        "y": 1601,
+        "w": 1452,
+        "h": 242
+    },
+    {
+        "id": "4df61c08c091eb2d",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - describe",
+        "links": [],
+        "x": 140,
+        "y": 80,
+        "wires": [
+            [
+                "88eb6feb224d6615"
+            ]
+        ],
+        "g": "c1a1db2363395a95"
+    },
+    {
+        "id": "88eb6feb224d6615",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "custom - describe",
+        "func": "msg.payload.project = 'dknr-unifi';\n\nmsg.payload.hmi = {\n    'detail': 'Etat',\n    'presence': 'Présence',\n    'mqtt': 'Configurer'\n};\n\n// Translation of names (french is the reference language)\nmsg.payload.translate = {\n    'en': {}\n};\n\nconst fault = ['Défaut', 'fault', 'sensor', 'binary', '', true, {}, 'binary_sensor', '', 'problem', 'fault'];\nconst connected = ['Connecté', 'connected', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'connectivity', 'connected'];\nconst update = ['Mise à jour disponible', 'update', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'update', 'update'];\nconst temperature = ['Température', 'temperature', 'sensor', 'number', '°C', 0, {}, 'sensor', 'measurement', 'temperature', 'temperature'];\nconst usage = ['Occupation', 'usage', 'sensor', 'number', '%', 0, {}, 'sensor', 'measurement', '', 'usage'];\nconst problem = ['Alerte', 'problem', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'problem', 'problem'];\n\n// control entry: [name, entity, group, type, unit, default value, options: {key: name}, ha type, ha state_class, ha device_class, device field]\n// binary values: 1 = true (fault, connected, update available, alert, detected, present)\nmsg.payload.control = {\n    // UniFi Network application of the UDM-Pro\n    'network': {\n        'fault': fault,\n        'internet': ['Internet', 'internet', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'connectivity', 'internet'],\n        'latency': ['Latence internet', 'latency', 'sensor', 'number', 'ms', 0, {}, 'sensor', 'measurement', 'duration', 'latency'],\n        'clients': ['Clients connectés', 'clients', 'sensor', 'number', '', 0, {}, 'sensor', 'measurement', '', 'clients']\n    },\n    'gateway': {\n        'connected': connected,\n        'update': update,\n        'temperature': temperature\n    },\n    'switch': {\n        'connected': connected,\n        'update': update,\n        'temperature': temperature\n    },\n    'ap': {\n        'connected': connected,\n        'update': update,\n        'temperature': temperature\n    },\n    'device': {\n        'connected': connected,\n        'update': update\n    },\n    // followed phones\n    'phone': {\n        'presence': ['Présence', 'presence', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'presence', 'presence']\n    },\n    // UniFi Protect application of the UDM-Pro\n    'protect': {\n        'fault': fault,\n        'disk': ['Alerte disque', 'disk', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'problem', 'disk'],\n        'usage': usage\n    },\n    'camera': {\n        'connected': connected,\n        'motion': ['Mouvement', 'motion', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'motion', 'motion'],\n        'person': ['Personne', 'person', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'occupancy', 'person'],\n        'vehicle': ['Véhicule', 'vehicle', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'motion', 'vehicle'],\n        'animal': ['Animal', 'animal', 'sensor', 'binary', '', false, {}, 'binary_sensor', '', 'motion', 'animal']\n    },\n    // UniFi Drive (NAS)\n    'nas': {\n        'fault': fault,\n        'temperature': temperature,\n        'update': update,\n        'usage': usage\n    },\n    'pool': {\n        'problem': problem,\n        'usage': usage\n    },\n    'disk': {\n        'problem': problem,\n        'temperature': temperature\n    }\n};\n\n// Etat page labels of families\nmsg.payload.families = {\n    'network': 'Réseau',\n    'gateway': 'Passerelle',\n    'switch': 'Switch',\n    'ap': 'Borne Wi-Fi',\n    'device': 'Appareil',\n    'phone': 'Téléphone',\n    'protect': 'Protect',\n    'camera': 'Caméra',\n    'nas': 'NAS',\n    'pool': 'Stockage',\n    'disk': 'Disque'\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 80,
+        "wires": [
+            [
+                "1b3ba7ef83dc9879"
+            ]
+        ],
+        "g": "c1a1db2363395a95"
+    },
+    {
+        "id": "1b3ba7ef83dc9879",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - describe",
+        "mode": "return",
+        "links": [],
+        "x": 520,
+        "y": 80,
+        "wires": [],
+        "g": "c1a1db2363395a95"
+    },
+    {
+        "id": "70ec9d97a8404d3b",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - menu",
+        "links": [
+            "d3965b3ecbc6aae9"
+        ],
+        "x": 140,
+        "y": 180,
+        "wires": [
+            [
+                "e0782a4454b3abda"
+            ]
+        ],
+        "g": "3aee2df5afef1111"
+    },
+    {
+        "id": "e0782a4454b3abda",
+        "type": "ui-template",
+        "z": "48135a54600713e8",
+        "group": "",
+        "page": "",
+        "ui": "df7710b4b2c4e55b",
+        "name": "custom - menu",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <Teleport v-if=\"mounted\" to=\"#oe_header\">\n        <v-toolbar class=\"oe_nav\"> \n        <v-btn-group variant=\"outlined\" divided>\n            <v-btn v-if=\"oe_menus.detail\" @click=\"oe_nav('detail')\" :title=\"oe_titles.detail\" icon=\"mdi-router-network\"></v-btn> \n            <v-btn v-if=\"oe_menus.presence\" @click=\"oe_nav('presence')\" :title=\"oe_titles.presence\" icon=\"mdi-cellphone-wireless\"></v-btn> \n            <v-btn v-if=\"oe_menus.mqtt\" @click=\"oe_nav('mqtt')\" :title=\"oe_titles.mqtt\" icon=\"mdi-cog\"></v-btn> \n        </v-btn-group>\n        <v-toolbar-title :text=\"msg.title\"></v-toolbar-title>\n        <v-btn :href=\"msg.git\"><img height=\"32px\" src=\"/icon.png\" :title=\"msg.full\"></img></v-btn>\n        </v-toolbar>\n    </Teleport>\n</template>\n\n<script>\n    export default {\n        data() {\n            return {\n                oe_menus: { detail: true, presence: true, mqtt: true },\n                oe_titles: { detail: '', presence: '', mqtt: '' },\n                mounted: false\n            }\n        },\n        mounted() {\n            let div = document.createElement(\"div\");\n            div.id=\"oe_header\";\n            const el = document.body.querySelector(\"#app\").prepend(div);\n            this.mounted = true;\n        },\n        methods: {\n            oe_nav: function (page) {\n                this.send(page)\n            }\n        },\n        watch: {\n            msg: function (msg) {\n                document.documentElement.setAttribute(\"lang\", msg.lang);\n                document.documentElement.setAttribute(\"translate\", \"no\");\n                document.title = msg.title;\n                this.oe_menus = msg.menus;\n                this.oe_titles = msg.titles;\n            }\n        }\n    }\n\n</script>",
+        "storeOutMessages": true,
+        "passthru": false,
+        "resendOnRefresh": true,
+        "templateScope": "widget:ui",
+        "className": "",
+        "x": 330,
+        "y": 180,
+        "wires": [
+            [
+                "ab9cd418038cefb2"
+            ]
+        ],
+        "g": "3aee2df5afef1111"
+    },
+    {
+        "id": "ab9cd418038cefb2",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - menu",
+        "mode": "link",
+        "links": [
+            "7adf1bcdd6df3b31"
+        ],
+        "x": 520,
+        "y": 180,
+        "wires": [],
+        "g": "3aee2df5afef1111"
+    },
+    {
+        "id": "d43dca60b6f4e632",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "unifi - lib",
+        "func": "// see Setup tab: the consoles access is built at start\nreturn null;\n",
+        "outputs": 0,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// UniFi OS consoles access, shared by every function of this flow (global 'lib', memoryOnly)\n//\n// - local account (POST /api/auth/login), TOKEN cookie and CSRF token, the session is reused\n// - the console certificate is pinned (SHA-256 fingerprint from the environment), it is checked\n//   before anything is sent: a console without pin or with another certificate gets no request\n// - key exchange: hybrid post-quantum group X25519MLKEM768 first when Node.js supports it,\n//   the group really negotiated is kept to be shown in the Etat page\n// - a refused login pauses the next logins (1 min, doubled up to 15 min)\n//\n// Consoles: 'unifi' (UDM-Pro: Network and Protect) and 'nas' (UniFi Drive)\n//   DKNR_UNIFI_HOST, DKNR_UNIFI_USERNAME, DKNR_UNIFI_PASSWORD, DKNR_UNIFI_FINGERPRINT, DKNR_UNIFI_SITE\n//   DKNR_NAS_HOST, DKNR_NAS_USERNAME, DKNR_NAS_PASSWORD, DKNR_NAS_FINGERPRINT\n\nconst PREFIX = { 'unifi': 'DKNR_UNIFI_', 'nas': 'DKNR_NAS_' };\nconst LABEL = { 'unifi': 'UDM-Pro', 'nas': 'NAS' };\nconst TIMEOUT = 15000;\nconst BLOCK_BASE = 60000;\nconst BLOCK_MAX = 900000;\n\n// post-quantum hybrid group first, classic groups as fallback\nlet curves = 'X25519MLKEM768:X25519:P-256:P-384';\ntry {\n    tls.createSecureContext({ 'ecdhCurve': curves });\n} catch (e) {\n    curves = 'X25519:P-256:P-384';\n}\n\nconst states = {};\n\nfunction norm(fp) {\n    return String(fp || '').replace(/[^0-9a-fA-F]/g, '').toUpperCase();\n}\n\nfunction pretty(fp) {\n    const n = norm(fp);\n\n    return n === '' ? '' : n.match(/.{2}/g).join(':');\n}\n\nfunction cfg(name) {\n    const p = PREFIX[name];\n    const host = String(env.get(p + 'HOST') || '').trim();\n    let port = 443;\n    let h = host;\n    const m = host.match(/^\\[?([^\\]]+?)\\]?(?::(\\d+))?$/);\n    if (m && host.split(':').length <= 2) {\n        h = m[1];\n        port = Number(m[2] || 443);\n    }\n\n    return {\n        'name': name,\n        'label': LABEL[name],\n        'host': h,\n        'port': port,\n        'username': String(env.get(p + 'USERNAME') || ''),\n        'password': String(env.get(p + 'PASSWORD') || ''),\n        'pin': norm(env.get(p + 'FINGERPRINT')),\n        'site': String(env.get(p + 'SITE') || 'default'),\n        'configured': h !== '' && String(env.get(p + 'USERNAME') || '') !== '' && String(env.get(p + 'PASSWORD') || '') !== ''\n    };\n}\n\nfunction state(name) {\n    if (typeof states[name] !== 'object') {\n        states[name] = {\n            'status': 'init',    // init, config, pin, login, ok, error\n            'error': '',\n            'cookie': '',\n            'csrf': '',\n            'fingerprint': '',   // certificate seen on last connection\n            'group': '',         // key exchange group of last connection\n            'protocol': '',\n            'blockUntil': 0,\n            'blockCount': 0,\n            'lastOk': 0,\n            'agent': null,\n            'agentKey': ''\n        };\n    }\n\n    return states[name];\n}\n\nfunction fail(name, status, error) {\n    const s = state(name);\n    s.status = status;\n    s.error = String(error || '').slice(0, 200);\n}\n\n// Agent whose sockets are given to HTTP only once the certificate matches the pin\nfunction agent(name) {\n    const c = cfg(name);\n    const s = state(name);\n    const key = [c.host, c.port, c.pin].join('|');\n    if (s.agent && s.agentKey === key) {\n\n        return s.agent;\n    }\n    if (s.agent) {\n        s.agent.destroy();\n    }\n\n    const a = new https.Agent({ 'keepAlive': true, 'maxSockets': 4, 'timeout': TIMEOUT });\n    a.createConnection = function (options, oncreate) {\n        let done = false;\n        const finish = (err, sock) => {\n            if (done) {\n\n                return;\n            }\n            done = true;\n            oncreate(err, sock);\n        };\n        const sock = tls.connect({\n            'host': c.host,\n            'port': c.port,\n            'servername': net.isIP(c.host) ? undefined : c.host,\n            'rejectUnauthorized': false,\n            'ecdhCurve': curves,\n            'minVersion': 'TLSv1.2',\n            'ALPNProtocols': ['http/1.1']\n        });\n        sock.setTimeout(TIMEOUT, () => {\n            sock.destroy();\n            finish(new Error('délai de connexion dépassé'));\n        });\n        sock.once('error', e => finish(e));\n        sock.once('secureConnect', () => {\n            const cert = sock.getPeerCertificate() || {};\n            const info = sock.getEphemeralKeyInfo() || {};\n            s.fingerprint = pretty(cert.fingerprint256);\n            s.protocol = String(sock.getProtocol() || '');\n            // Node.js describes classic (EC)DH groups only: an empty answer on TLS 1.3 while\n            // the hybrid group was offered first means that the hybrid group was chosen\n            if (info.name || info.type) {\n                s.group = String(info.name || info.type);\n            } else if (s.protocol === 'TLSv1.3' && /MLKEM/.test(curves)) {\n                s.group = 'X25519MLKEM768';\n            } else {\n                s.group = '';\n            }\n            if (c.pin === '') {\n                sock.destroy();\n                const e = new Error('empreinte du certificat absente (' + PREFIX[name] + 'FINGERPRINT)');\n                e.code = 'PIN';\n                finish(e);\n\n                return;\n            }\n            if (norm(cert.fingerprint256) !== c.pin) {\n                sock.destroy();\n                const e = new Error('le certificat ne correspond pas à l\\'empreinte épinglée');\n                e.code = 'PIN';\n                finish(e);\n\n                return;\n            }\n            sock.setTimeout(0);\n            finish(null, sock);\n        });\n    };\n    s.agent = a;\n    s.agentKey = key;\n\n    return a;\n}\n\nfunction raw(name, method, path, body, headers) {\n    const c = cfg(name);\n    const s = state(name);\n\n    return new Promise((resolve, reject) => {\n        const data = body === undefined ? undefined : Buffer.from(JSON.stringify(body));\n        const h = Object.assign({ 'Accept': 'application/json' }, headers || {});\n        if (data) {\n            h['Content-Type'] = 'application/json';\n            h['Content-Length'] = data.length;\n        }\n        if (s.cookie !== '') {\n            h['Cookie'] = s.cookie;\n        }\n        if (s.csrf !== '') {\n            h['X-CSRF-Token'] = s.csrf;\n        }\n        const req = https.request({\n            'host': c.host,\n            'port': c.port,\n            'method': method,\n            'path': path,\n            'headers': h,\n            'agent': agent(name),\n            'timeout': TIMEOUT\n        }, res => {\n            const chunks = [];\n            res.on('data', d => chunks.push(d));\n            res.on('end', () => {\n                const updated = res.headers['x-updated-csrf-token'] || res.headers['x-csrf-token'];\n                if (updated) {\n                    s.csrf = String(updated);\n                }\n                const text = Buffer.concat(chunks).toString('utf8');\n                let json;\n                try {\n                    json = text === '' ? null : JSON.parse(text);\n                } catch (e) {\n                    json = undefined;\n                }\n                resolve({ 'status': res.statusCode, 'headers': res.headers, 'json': json, 'text': text });\n            });\n            res.on('error', reject);\n        });\n        req.on('timeout', () => req.destroy(new Error('délai de réponse dépassé')));\n        req.on('error', reject);\n        if (data) {\n            req.write(data);\n        }\n        req.end();\n    });\n}\n\nasync function login(name) {\n    const c = cfg(name);\n    const s = state(name);\n    const now = Date.now();\n\n    if (!c.configured) {\n        fail(name, 'config', 'console non configurée (' + PREFIX[name] + 'HOST, USERNAME, PASSWORD)');\n        throw new Error(s.error);\n    }\n    if (s.blockUntil > now) {\n        throw new Error('connexion en pause après un refus (' + Math.ceil((s.blockUntil - now) / 1000) + ' s) : ' + s.error);\n    }\n\n    s.cookie = '';\n    s.csrf = '';\n    let res;\n    try {\n        res = await raw(name, 'POST', '/api/auth/login', { 'username': c.username, 'password': c.password, 'rememberMe': true });\n    } catch (e) {\n        fail(name, e.code === 'PIN' ? 'pin' : 'error', e.message);\n        throw e;\n    }\n\n    if (res.status === 200) {\n        const cookies = [].concat(res.headers['set-cookie'] || []);\n        const token = cookies.map(x => String(x).split(';')[0]).find(x => x.startsWith('TOKEN='));\n        if (!token) {\n            fail(name, 'login', 'connexion acceptée sans jeton de session');\n            throw new Error(s.error);\n        }\n        s.cookie = token;\n        s.blockCount = 0;\n        s.blockUntil = 0;\n        s.status = 'ok';\n        s.error = '';\n\n        return true;\n    }\n\n    // refused (bad password, too many attempts): pause the next logins\n    s.blockCount++;\n    s.blockUntil = now + Math.min(BLOCK_MAX, BLOCK_BASE * Math.pow(2, s.blockCount - 1));\n    const msg = res.json && (res.json.message || res.json.code) ? (res.json.message || res.json.code) : 'HTTP ' + res.status;\n    fail(name, 'login', 'connexion refusée : ' + msg);\n    throw new Error(s.error);\n}\n\n// GET a JSON document, login first if needed and once again if the session expired\nasync function get(name, path) {\n    const s = state(name);\n    if (s.cookie === '') {\n        await login(name);\n    }\n    let res;\n    try {\n        res = await raw(name, 'GET', path);\n    } catch (e) {\n        fail(name, e.code === 'PIN' ? 'pin' : 'error', e.message);\n        throw e;\n    }\n    if (res.status === 401) {\n        await login(name);\n        res = await raw(name, 'GET', path);\n    }\n    if (res.status === 401 || res.status === 403) {\n        const e = new Error('accès refusé à ' + path + ' (droits du compte)');\n        e.status = res.status;\n        fail(name, 'error', e.message);\n        throw e;\n    }\n    if (res.status !== 200) {\n        const e = new Error('HTTP ' + res.status + ' sur ' + path);\n        e.status = res.status;\n        throw e;\n    }\n    if (res.json === undefined) {\n        const e = new Error('réponse illisible sur ' + path);\n        e.status = res.status;\n        throw e;\n    }\n    s.status = 'ok';\n    s.error = '';\n    s.lastOk = Date.now();\n\n    // UniFi Drive wraps its answers: { err, data }\n    if (res.json && typeof res.json === 'object' && !Array.isArray(res.json) && 'err' in res.json) {\n        if (res.json.err) {\n            const m = typeof res.json.err === 'object' ? (res.json.err.msg || res.json.err.message || res.json.err.code) : res.json.err;\n            throw new Error('erreur sur ' + path + ' : ' + String(m).slice(0, 100));\n        }\n\n        return res.json.data;\n    }\n\n    return res.json;\n}\n\n// Websocket on the console with the session cookie\nasync function websocket(name, path) {\n    const s = state(name);\n    if (s.cookie === '') {\n        await login(name);\n    }\n    const c = cfg(name);\n    const headers = { 'Cookie': s.cookie };\n    if (s.csrf !== '') {\n        headers['X-CSRF-Token'] = s.csrf;\n    }\n\n    return new WebSocket('wss://' + (c.host.includes(':') ? '[' + c.host + ']' : c.host) + ':' + c.port + path, {\n        'agent': agent(name),\n        'headers': headers,\n        'handshakeTimeout': TIMEOUT\n    });\n}\n\nfunction info(name) {\n    const c = cfg(name);\n    const s = state(name);\n\n    return {\n        'name': name,\n        'label': c.label,\n        'host': c.host,\n        'configured': c.configured,\n        'pinned': c.pin !== '',\n        'status': s.status,\n        'error': s.error,\n        'fingerprint': s.fingerprint,\n        'group': s.group,\n        'protocol': s.protocol,\n        'pq': /MLKEM/i.test(s.group),\n        'lastOk': s.lastOk,\n        'curves': curves\n    };\n}\n\nglobal.set('lib', {\n    'cfg': cfg,\n    'state': state,\n    'get': get,\n    'login': login,\n    'websocket': websocket,\n    'info': info,\n    'fail': fail,\n    'pretty': pretty,\n    'curves': curves\n}, 'memoryOnly');\n\nnode.status({ 'fill': 'green', 'shape': 'dot', 'text': /MLKEM/.test(curves) ? 'TLS hybride post-quantique proposé' : 'TLS classique' });\n",
+        "finalize": "",
+        "libs": [
+            {
+                "var": "https",
+                "module": "https"
+            },
+            {
+                "var": "tls",
+                "module": "tls"
+            },
+            {
+                "var": "net",
+                "module": "net"
+            },
+            {
+                "var": "WebSocket",
+                "module": "ws"
+            }
+        ],
+        "x": 200,
+        "y": 280,
+        "wires": [],
+        "g": "658262ac6e501c55"
+    },
+    {
+        "id": "721cf00ebed81a5a",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "5 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "3",
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 380,
+        "wires": [
+            [
+                "24722c77494a1e71"
+            ]
+        ],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "f8d6693c91f38b82",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - now",
+        "links": [
+            "8e2e8d766a762e16",
+            "b235fed1d99e5405"
+        ],
+        "x": 150,
+        "y": 430,
+        "wires": [
+            [
+                "24722c77494a1e71",
+                "466295e3b54b32b3"
+            ]
+        ],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "b0d564914013ed0e",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - network - now",
+        "links": [
+            "0a23ab10b5b5f9ef",
+            "4b6e982b7fcbcf46"
+        ],
+        "x": 150,
+        "y": 480,
+        "wires": [
+            [
+                "24722c77494a1e71"
+            ]
+        ],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "24722c77494a1e71",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "network",
+        "func": "// UniFi Network reading (UDM-Pro): internet, network devices, presence of the followed phones\n// input: tick (every 5 s), 'now' (websocket event, refresh request)\n// output 1: publish (topic = device id) / output 2: discovery / output 3: boot done\n\nconst lib = global.get('lib', 'memoryOnly');\nif (typeof lib !== 'object') {\n\n    return null;\n}\n\nconst c = lib.cfg('unifi');\nif (!c.configured) {\n    lib.fail('unifi', 'config', 'console non configurée (DKNR_UNIFI_HOST, DKNR_UNIFI_USERNAME, DKNR_UNIFI_PASSWORD)');\n    node.status({ 'fill': 'grey', 'shape': 'ring', 'text': 'non configuré' });\n\n    return null;\n}\n\nconst now = Date.now();\nconst interval = Math.max(10, Number(global.get('mqtt.interval', 'default')) || 30) * 1000;\nconst departure = Math.max(0, Number(global.get('mqtt.departure', 'default') ?? 600)) * 1000;\nlet run = context.get('run', 'memoryOnly') || { 'busy': false, 'last': 0, 'booted': false };\n\nif (run.busy) {\n\n    return null;\n}\n// websocket events and refresh ask for a read at once, 3 s between two reads at least\nif (msg.topic === 'now' ? now - run.last < 3000 : now - run.last < interval) {\n\n    return null;\n}\n\nrun.busy = true;\nrun.last = now;\ncontext.set('run', run, 'memoryOnly');\n\nconst base = '/proxy/network/api/s/' + encodeURIComponent(c.site);\n\nfunction mac(m) {\n\n    return String(m || '').toLowerCase().replace(/[^0-9a-f]/g, '');\n}\n\nfunction family(type) {\n    if (['udm', 'ugw', 'uxg', 'ucg'].includes(type)) {\n\n        return 'gateway';\n    }\n    if (type === 'usw') {\n\n        return 'switch';\n    }\n    if (type === 'uap') {\n\n        return 'ap';\n    }\n\n    return 'device';\n}\n\nfunction temperature(d) {\n    if (typeof d.general_temperature === 'number') {\n\n        return Math.round(d.general_temperature * 10) / 10;\n    }\n    const list = Array.isArray(d.temperatures) ? d.temperatures.map(t => Number(t.value)).filter(v => !isNaN(v)) : [];\n\n    return list.length > 0 ? Math.round(Math.max(...list) * 10) / 10 : undefined;\n}\n\nfunction expect(ok, what) {\n    if (!ok) {\n        // Network alpha updates may change the documents: do not publish wrong values\n        throw new Error('format inattendu de ' + what + ' (version de Network modifiée ?)');\n    }\n}\n\n(async () => {\n    const devices = global.get('devices', 'memoryOnly') || {};\n    const known = Object.keys(devices).length;\n    let send = [];\n\n    try {\n        const health = await lib.get('unifi', base + '/stat/health');\n        const list = await lib.get('unifi', base + '/stat/device');\n        const sta = await lib.get('unifi', base + '/stat/sta');\n\n        expect(health && Array.isArray(health.data), 'stat/health');\n        expect(list && Array.isArray(list.data), 'stat/device');\n        expect(sta && Array.isArray(sta.data), 'stat/sta');\n\n        const sub = {};\n        for (const h of health.data) {\n            sub[h.subsystem] = h;\n        }\n        expect(typeof sub.wan === 'object' || typeof sub.www === 'object', 'stat/health (pas de sous-système wan)');\n\n        // console\n        const net = devices.network || { 'id': 'network', 'family': 'network', 'name': 'Réseau', 'model': 'UniFi Network' };\n        const wan = sub.wan ? sub.wan.status === 'ok' : true;\n        const www = sub.www ? sub.www.status === 'ok' : true;\n        net.internet = wan && www;\n        net.latency = sub.www && typeof sub.www.latency === 'number' ? sub.www.latency : undefined;\n        net.clients = sta.data.length;\n        net.updated = now;\n        devices.network = net;\n        send.push('network');\n\n        // network devices\n        for (const d of list.data) {\n            const id = mac(d.mac);\n            if (id === '' || d.adopted === false) {\n\n                continue;\n            }\n            const dev = devices[id] || { 'id': id };\n            dev.family = family(d.type);\n            dev.name = d.name || d.model || id;\n            dev.model = d.model || '';\n            dev.connected = d.state === 1;\n            dev.update = d.upgradable === true;\n            dev.temperature = temperature(d);\n            dev.firmware = d.version || '';\n            dev.updated = now;\n            devices[id] = dev;\n            send.push(id);\n        }\n\n        // clients (Présence page) and followed phones\n        let clients = {};\n        for (const s of sta.data) {\n            const id = mac(s.mac);\n            if (id === '') {\n\n                continue;\n            }\n            clients[id] = {\n                'mac': s.mac,\n                'name': s.name || s.hostname || s.oui || s.mac,\n                'wired': s.is_wired === true,\n                'essid': s.essid || '',\n                'seen': Number(s.last_seen) * 1000 || now\n            };\n        }\n        flow.set('clients', clients, 'memoryOnly');\n\n        const phones = global.get('phones', 'default') || {};\n        let seen = flow.get('seen', 'memoryOnly') || {};\n        for (const id in phones) {\n            if (typeof clients[id] === 'object') {\n                seen[id] = now;\n            }\n            const dev = devices['phone_' + id] || { 'id': 'phone_' + id, 'family': 'phone', 'model': 'Téléphone' };\n            dev.name = phones[id].name || id;\n            dev.mac = id;\n            dev.presence = typeof seen[id] === 'number' && now - seen[id] <= departure;\n            dev.updated = now;\n            devices['phone_' + id] = dev;\n            send.push('phone_' + id);\n        }\n        flow.set('seen', seen, 'memoryOnly');\n\n        global.set('devices', devices, 'memoryOnly');\n        context.set('error', '', 'memoryOnly');\n        node.status({ 'fill': 'green', 'shape': 'dot', 'text': (net.internet ? 'internet ok' : 'internet coupé') + ', ' + list.data.length + ' appareils, ' + sta.data.length + ' clients' });\n\n        node.send([send.map(id => ({ 'topic': id, 'payload': id })), Object.keys(devices).length !== known ? { 'topic': 'discovery', 'payload': '' } : null, null]);\n\n        if (!run.booted) {\n            run.booted = true;\n            node.send([null, null, { 'payload': 'network' }]);\n        }\n    } catch (e) {\n        if (lib.state('unifi').status === 'ok') {\n            lib.fail('unifi', 'error', e.message);\n        }\n        node.status({ 'fill': 'red', 'shape': 'ring', 'text': e.message.slice(0, 60) });\n        // same error again: not repeated in the log\n            if (context.get('error', 'memoryOnly') !== e.message) {\n                context.set('error', e.message, 'memoryOnly');\n                node.warn('Network : ' + e.message);\n            }\n    } finally {\n        run.busy = false;\n        context.set('run', run, 'memoryOnly');\n    }\n})();\n\nreturn null;\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 380,
+        "wires": [
+            [
+                "ba6a0db493644329"
+            ],
+            [
+                "4ed7d45ceece32b6"
+            ],
+            [
+                "3c50468eac9df25b"
+            ]
+        ],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "ba6a0db493644329",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - network - publish",
+        "mode": "link",
+        "links": [
+            "9d3c7fa717e2c2f5"
+        ],
+        "x": 570,
+        "y": 340,
+        "wires": [],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "4ed7d45ceece32b6",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - network - discovery",
+        "mode": "link",
+        "links": [
+            "b898845c38151a25"
+        ],
+        "x": 570,
+        "y": 380,
+        "wires": [],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "3c50468eac9df25b",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - network - boot",
+        "mode": "link",
+        "links": [
+            "e8ff24371aabefee"
+        ],
+        "x": 570,
+        "y": 420,
+        "wires": [],
+        "g": "22a18201d679e96a"
+    },
+    {
+        "id": "16691ca85d80912f",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "10 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "15",
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 520,
+        "wires": [
+            [
+                "8a58bd633924f02f"
+            ]
+        ],
+        "g": "36072f9c8a949492"
+    },
+    {
+        "id": "8a58bd633924f02f",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "network events",
+        "func": "// UniFi Network events websocket: a followed phone that connects or leaves asks for a read at once\n// input: tick (every 10 s) keeps the websocket open\n// output 1: 'now' to the Network reading\n\nconst lib = global.get('lib', 'memoryOnly');\nif (typeof lib !== 'object' || !lib.cfg('unifi').configured || lib.state('unifi').status !== 'ok') {\n\n    return null;\n}\n\nlet ws = context.get('ws', 'memoryOnly');\nif (ws && (ws.readyState === 0 || ws.readyState === 1)) {\n\n    return null;\n}\nif (context.get('connecting', 'memoryOnly') === true) {\n\n    return null;\n}\ncontext.set('connecting', true, 'memoryOnly');\n\nconst site = encodeURIComponent(lib.cfg('unifi').site);\n\nfunction mac(m) {\n\n    return String(m || '').toLowerCase().replace(/[^0-9a-f]/g, '');\n}\n\n(async () => {\n    try {\n        ws = await lib.websocket('unifi', '/proxy/network/wss/s/' + site + '/events?clients=v2');\n        context.set('ws', ws, 'memoryOnly');\n\n        ws.on('open', () => node.status({ 'fill': 'green', 'shape': 'dot', 'text': 'événements reçus' }));\n        ws.on('message', data => {\n            let m;\n            try {\n                m = JSON.parse(String(data));\n            } catch (e) {\n\n                return;\n            }\n            const phones = global.get('phones', 'default') || {};\n            const list = Array.isArray(m.data) ? m.data : [];\n            // client connected / disconnected / roaming events, or client list sync\n            for (const d of list) {\n                const ids = [d.user, d.mac, d.client, d.sta].map(mac).filter(x => x !== '');\n                if (ids.some(id => typeof phones[id] === 'object')) {\n                    node.send({ 'topic': 'now', 'payload': 'event' });\n\n                    return;\n                }\n            }\n        });\n        ws.on('close', () => node.status({ 'fill': 'yellow', 'shape': 'ring', 'text': 'fermé' }));\n        ws.on('error', e => {\n            node.status({ 'fill': 'red', 'shape': 'ring', 'text': String(e.message).slice(0, 60) });\n        });\n    } catch (e) {\n        node.status({ 'fill': 'red', 'shape': 'ring', 'text': String(e.message).slice(0, 60) });\n    } finally {\n        context.set('connecting', false, 'memoryOnly');\n    }\n})();\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "const ws = context.get('ws', 'memoryOnly');\nif (ws) {\n    ws.terminate();\n}\n",
+        "libs": [],
+        "x": 360,
+        "y": 520,
+        "wires": [
+            [
+                "0a23ab10b5b5f9ef"
+            ]
+        ],
+        "g": "36072f9c8a949492"
+    },
+    {
+        "id": "0a23ab10b5b5f9ef",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - network - now",
+        "mode": "link",
+        "links": [
+            "b0d564914013ed0e"
+        ],
+        "x": 570,
+        "y": 520,
+        "wires": [],
+        "g": "36072f9c8a949492"
+    },
+    {
+        "id": "b3928aee22285e3c",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "10 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 620,
+        "wires": [
+            [
+                "b0a404aefde58a29"
+            ]
+        ],
+        "g": "a7ceb76a6de3ee3e"
+    },
+    {
+        "id": "b0a404aefde58a29",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "protect",
+        "func": "// UniFi Protect reading (UDM-Pro): cameras state, motion and smart detections in real time\n// - bootstrap (/proxy/protect/api/bootstrap) at start, every 5 minutes and after a lost websocket\n// - updates websocket (/proxy/protect/ws/updates): binary frames, action then data\n// input: tick (every 10 s)\n// output 1: publish (topic = device id) / output 2: discovery / output 3: boot done\n\nconst lib = global.get('lib', 'memoryOnly');\nif (typeof lib !== 'object' || !lib.cfg('unifi').configured) {\n\n    return null;\n}\n\nconst BOOTSTRAP = 300000;\nconst SMART_MAX = 120000;    // a smart detection without end is closed after 2 minutes\nconst TYPES = ['person', 'vehicle', 'animal'];\nconst SMART_EVENTS = ['smartDetectZone', 'smartDetectLine', 'smartDetectLoiterZone'];\nconst HEALTHY = ['initializing', 'expanding', 'spare', 'normal'];\n\nconst now = Date.now();\nlet st = context.get('st', 'memoryOnly');\nif (typeof st !== 'object') {\n    st = {\n        'busy': false,\n        'bootstrap': 0,\n        'lastUpdateId': '',\n        'ws': null,\n        'wsOpen': 0,         // time of websocket opening, 0 when closed\n        'cams': {},          // protect camera id => device id\n        'events': {},        // protect event id => { cam, types, start }\n        'absent': false,     // no Protect on this console\n        'booted': false\n    };\n    context.set('st', st, 'memoryOnly');\n}\n\nfunction publish(ids, discovery) {\n    node.send([[...new Set(ids)].map(id => ({ 'topic': id, 'payload': id })), discovery ? { 'topic': 'discovery', 'payload': '' } : null, null]);\n}\n\nfunction mac(m) {\n\n    return String(m || '').toLowerCase().replace(/[^0-9a-f]/g, '');\n}\n\n// current smart detections of a camera from its open events\nfunction smart(devices, camId) {\n    const id = st.cams[camId];\n    const dev = devices[id];\n    if (typeof dev !== 'object') {\n\n        return;\n    }\n    for (const t of TYPES) {\n        if (!Array.isArray(dev.smartTypes) || !dev.smartTypes.includes(t)) {\n\n            continue;\n        }\n        dev[t] = Object.values(st.events).some(e => e.cam === camId && e.types.includes(t));\n    }\n}\n\nfunction camera(devices, c) {\n    const id = 'cam_' + (mac(c.mac) || c.id);\n    st.cams[c.id] = id;\n    const dev = devices[id] || { 'id': id, 'family': 'camera' };\n    const isNew = typeof devices[id] !== 'object';\n    dev.name = c.name || c.marketName || c.type || id;\n    dev.model = c.marketName || c.type || '';\n    dev.connected = c.state === 'CONNECTED';\n    dev.motion = c.isMotionDetected === true;\n    // smart detections the camera supports (UniFi cameras; ONVIF cameras report none)\n    const flags = c.featureFlags || {};\n    dev.smartTypes = (Array.isArray(flags.smartDetectTypes) ? flags.smartDetectTypes : []).filter(t => TYPES.includes(t));\n    for (const t of TYPES) {\n        if (dev.smartTypes.includes(t)) {\n            dev[t] = dev[t] === true;\n        } else {\n            delete dev[t];\n        }\n    }\n    dev.updated = now;\n    devices[id] = dev;\n\n    return isNew;\n}\n\nfunction nvr(devices, n) {\n    const dev = devices.protect || { 'id': 'protect', 'family': 'protect', 'name': 'Protect', 'model': 'UniFi Protect' };\n    const disks = (((n.systemInfo || {}).ustorage || {}).disks || []).filter(d => d.state !== 'nodisk');\n    // no disk list on this console: the entity is not published\n    dev.disk = disks.length > 0 ? disks.some(d => !HEALTHY.includes(d.state)) : undefined;\n    const stats = n.storageStats || {};\n    dev.usage = typeof stats.utilization === 'number' ? Math.round(stats.utilization * 10) / 10 : undefined;\n    dev.model = n.marketName || n.type || 'UniFi Protect';\n    dev.version = n.version || '';\n    dev.updated = now;\n    devices.protect = dev;\n}\n\nfunction decode(buf) {\n    const frames = [];\n    let pos = 0;\n    while (frames.length < 2 && pos + 8 <= buf.length) {\n        const format = buf.readInt8(pos + 1);\n        const deflated = buf.readInt8(pos + 2);\n        const size = buf.readInt32BE(pos + 4);\n        let data = buf.subarray(pos + 8, pos + 8 + size);\n        if (deflated) {\n            data = zlib.inflateSync(data);\n        }\n        frames.push(format === 1 ? JSON.parse(data.toString('utf8')) : format === 2 ? data.toString('utf8') : data);\n        pos += 8 + size;\n    }\n    if (frames.length < 2 || typeof frames[0] !== 'object') {\n        throw new Error('trame inattendue');\n    }\n\n    return { 'action': frames[0], 'data': frames[1] };\n}\n\nfunction onFrame(buf) {\n    let p;\n    try {\n        p = decode(Buffer.isBuffer(buf) ? buf : Buffer.from(buf));\n    } catch (e) {\n        // same error again: not repeated in the log\n        if (context.get('error', 'memoryOnly') !== e.message) {\n            context.set('error', e.message, 'memoryOnly');\n            node.warn('Protect : ' + e.message);\n        }\n\n        return;\n    }\n    const a = p.action || {};\n    const d = typeof p.data === 'object' && p.data !== null && !Buffer.isBuffer(p.data) ? p.data : {};\n    if (a.newUpdateId) {\n        st.lastUpdateId = a.newUpdateId;\n    }\n    const devices = global.get('devices', 'memoryOnly') || {};\n    const t = Date.now();\n\n    if (a.modelKey === 'camera' && a.action === 'update') {\n        const id = st.cams[a.id];\n        const dev = devices[id];\n        if (typeof dev !== 'object') {\n\n            return;\n        }\n        let changed = false;\n        if (typeof d.isMotionDetected === 'boolean') {\n            dev.motion = d.isMotionDetected;\n            changed = true;\n        }\n        if (typeof d.state === 'string') {\n            dev.connected = d.state === 'CONNECTED';\n            changed = true;\n        }\n        if (changed) {\n            dev.updated = t;\n            global.set('devices', devices, 'memoryOnly');\n            publish([id], false);\n        }\n\n        return;\n    }\n\n    if (a.modelKey === 'event') {\n        let ev = st.events[a.id];\n        if (a.action === 'add') {\n            if (!SMART_EVENTS.includes(d.type) || typeof st.cams[d.camera] !== 'string') {\n\n                return;\n            }\n            ev = { 'cam': d.camera, 'types': [], 'start': t };\n            st.events[a.id] = ev;\n        }\n        if (typeof ev !== 'object') {\n\n            return;\n        }\n        if (Array.isArray(d.smartDetectTypes)) {\n            ev.types = [...new Set(ev.types.concat(d.smartDetectTypes))].filter(x => TYPES.includes(x));\n        }\n        if (d.end) {\n            delete st.events[a.id];\n        }\n        smart(devices, ev.cam);\n        global.set('devices', devices, 'memoryOnly');\n        publish([st.cams[ev.cam]], false);\n\n        return;\n    }\n\n    if (a.modelKey === 'nvr' && a.action === 'update' && (d.systemInfo || d.storageStats)) {\n        const n = Object.assign({}, st.nvr || {}, d);\n        st.nvr = n;\n        nvr(devices, n);\n        global.set('devices', devices, 'memoryOnly');\n        publish(['protect'], false);\n    }\n}\n\nasync function bootstrap() {\n    const devices = global.get('devices', 'memoryOnly') || {};\n    let b;\n    try {\n        b = await lib.get('unifi', '/proxy/protect/api/bootstrap');\n    } catch (e) {\n        if (e.status === 404) {\n            // no Protect application on this console\n            st.absent = true;\n            st.bootstrap = Date.now();\n            delete devices.protect;\n            global.set('devices', devices, 'memoryOnly');\n        }\n        throw e;\n    }\n    if (!b || !Array.isArray(b.cameras) || typeof b.nvr !== 'object') {\n        throw new Error('format inattendu du bootstrap Protect (version de Protect modifiée ?)');\n    }\n    st.absent = false;\n    st.lastUpdateId = b.lastUpdateId || '';\n    st.nvr = b.nvr;\n    st.bootstrap = Date.now();\n    let added = typeof devices.protect !== 'object';\n    nvr(devices, b.nvr);\n    for (const c of b.cameras) {\n        if (c.isAdopted === false) {\n\n            continue;\n        }\n        added = camera(devices, c) || added;\n    }\n    global.set('devices', devices, 'memoryOnly');\n    publish(['protect'].concat(Object.values(st.cams)), added);\n}\n\nfunction live(on) {\n    const devices = global.get('devices', 'memoryOnly') || {};\n    if (typeof devices.protect === 'object') {\n        devices.protect.live = on;\n        global.set('devices', devices, 'memoryOnly');\n    }\n}\n\nasync function connect() {\n    const path = '/proxy/protect/ws/updates' + (st.lastUpdateId ? '?lastUpdateId=' + encodeURIComponent(st.lastUpdateId) : '');\n    const ws = await lib.websocket('unifi', path);\n    st.ws = ws;\n    ws.on('open', () => {\n        st.wsOpen = Date.now();\n        live(true);\n        node.status({ 'fill': 'green', 'shape': 'dot', 'text': Object.keys(st.cams).length + ' caméras, temps réel' });\n    });\n    ws.on('message', onFrame);\n    ws.on('close', () => {\n        st.wsOpen = 0;\n        live(false);\n        st.ws = null;\n        // values may have changed while closed\n        st.bootstrap = 0;\n        node.status({ 'fill': 'yellow', 'shape': 'ring', 'text': 'temps réel fermé' });\n    });\n    ws.on('error', e => node.warn('Protect websocket : ' + e.message));\n}\n\nif (st.busy) {\n\n    return null;\n}\n\n// smart detections without end\n{\n    const devices = global.get('devices', 'memoryOnly') || {};\n    let ids = [];\n    for (const k in st.events) {\n        if (now - st.events[k].start > SMART_MAX) {\n            const cam = st.events[k].cam;\n            delete st.events[k];\n            smart(devices, cam);\n            ids.push(st.cams[cam]);\n        }\n    }\n    if (ids.length > 0) {\n        global.set('devices', devices, 'memoryOnly');\n        publish(ids, false);\n    }\n}\n\nif (lib.state('unifi').status !== 'ok' && lib.state('unifi').cookie === '' && lib.state('unifi').blockUntil > now) {\n\n    return null;\n}\nif (st.absent && now - st.bootstrap < 3600000) {\n\n    return null;\n}\n\nst.busy = true;\n(async () => {\n    try {\n        if (now - st.bootstrap > BOOTSTRAP) {\n            await bootstrap();\n        }\n        if (st.ws === null) {\n            await connect();\n        }\n        context.set('error', '', 'memoryOnly');\n        if (!st.booted) {\n            st.booted = true;\n            node.send([null, null, { 'payload': 'protect' }]);\n        }\n    } catch (e) {\n        if (st.absent) {\n            node.status({ 'fill': 'grey', 'shape': 'ring', 'text': 'pas de Protect sur cette console' });\n        } else {\n            node.status({ 'fill': 'red', 'shape': 'ring', 'text': String(e.message).slice(0, 60) });\n            // same error again: not repeated in the log\n            if (context.get('error', 'memoryOnly') !== e.message) {\n                context.set('error', e.message, 'memoryOnly');\n                node.warn('Protect : ' + e.message);\n            }\n        }\n    } finally {\n        st.busy = false;\n    }\n})();\n\nreturn null;\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "const st = context.get('st', 'memoryOnly');\nif (st && st.ws) {\n    st.ws.terminate();\n}\n",
+        "libs": [
+            {
+                "var": "zlib",
+                "module": "zlib"
+            }
+        ],
+        "x": 360,
+        "y": 620,
+        "wires": [
+            [
+                "fd2eca0362830a8b"
+            ],
+            [
+                "96497b4602d7415f"
+            ],
+            [
+                "805a08dcda3d6149"
+            ]
+        ],
+        "g": "a7ceb76a6de3ee3e"
+    },
+    {
+        "id": "fd2eca0362830a8b",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - protect - publish",
+        "mode": "link",
+        "links": [
+            "9d3c7fa717e2c2f5"
+        ],
+        "x": 570,
+        "y": 580,
+        "wires": [],
+        "g": "a7ceb76a6de3ee3e"
+    },
+    {
+        "id": "96497b4602d7415f",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - protect - discovery",
+        "mode": "link",
+        "links": [
+            "b898845c38151a25"
+        ],
+        "x": 570,
+        "y": 620,
+        "wires": [],
+        "g": "a7ceb76a6de3ee3e"
+    },
+    {
+        "id": "805a08dcda3d6149",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - protect - boot",
+        "mode": "link",
+        "links": [
+            "e8ff24371aabefee"
+        ],
+        "x": 570,
+        "y": 660,
+        "wires": [],
+        "g": "a7ceb76a6de3ee3e"
+    },
+    {
+        "id": "5b8aad47fb4cef66",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "10 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "8",
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 760,
+        "wires": [
+            [
+                "466295e3b54b32b3"
+            ]
+        ],
+        "g": "12f898fc7821d5cb"
+    },
+    {
+        "id": "466295e3b54b32b3",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "nas",
+        "func": "// UniFi Drive reading (UNAS): system health, storage pools and disks\n// input: tick (every 10 s), 'now' (refresh request)\n// output 1: publish (topic = device id) / output 2: discovery / output 3: boot done\n\nconst lib = global.get('lib', 'memoryOnly');\nif (typeof lib !== 'object') {\n\n    return null;\n}\nif (!lib.cfg('nas').configured) {\n    node.status({ 'fill': 'grey', 'shape': 'ring', 'text': 'non configuré' });\n\n    return null;\n}\n\nconst now = Date.now();\nconst interval = Math.max(60, Number(global.get('mqtt.nas_interval', 'default')) || 300) * 1000;\nlet run = context.get('run', 'memoryOnly') || { 'busy': false, 'last': 0, 'booted': false };\n\nif (run.busy || (msg.topic === 'now' ? now - run.last < 10000 : now - run.last < interval)) {\n\n    return null;\n}\nrun.busy = true;\nrun.last = now;\ncontext.set('run', run, 'memoryOnly');\n\nfunction expect(ok, what) {\n    if (!ok) {\n        throw new Error('format inattendu de ' + what + ' (version de Drive modifiée ?)');\n    }\n}\n\n(async () => {\n    const devices = global.get('devices', 'memoryOnly') || {};\n    const known = Object.keys(devices).length;\n    let send = [];\n\n    try {\n        const sys = await lib.get('nas', '/api/system');\n        const storage = await lib.get('nas', '/proxy/drive/api/v2/storage');\n\n        expect(sys && typeof sys === 'object' && typeof sys.hardware === 'object', '/api/system');\n        expect(storage && Array.isArray(storage.pools) && Array.isArray(storage.disks), 'storage');\n\n        // console\n        const self = (((sys.devices || {}).unifiOS) || []).find(d => d.source === 'self' || (sys.mac && d.mac === sys.mac)) || {};\n        const drive = (((sys.apps || {}).controllers) || []).find(a => a.name === 'drive') || {};\n        const nas = devices.nas || { 'id': 'nas', 'family': 'nas' };\n        nas.name = sys.name || 'NAS';\n        nas.model = sys.hardware.name || sys.hardware.shortname || 'UNAS';\n        nas.temperature = typeof (sys.cpu || {}).temperature === 'number' ? Math.round(sys.cpu.temperature * 10) / 10 : undefined;\n        nas.update = !!(self.updateAvailable || drive.updateAvailable);\n        const pools = storage.pools.filter(p => typeof p === 'object');\n        const cap = pools.reduce((s, p) => s + (Number(p.capacity) || 0), 0);\n        const used = pools.reduce((s, p) => s + (Number(p.usage) || 0), 0);\n        nas.usage = cap > 0 ? Math.round(used / cap * 1000) / 10 : undefined;\n        nas.updated = now;\n        devices.nas = nas;\n        send.push('nas');\n\n        // storage pools: problem when not fully operational or less protected than configured\n        for (const p of pools) {\n            const id = 'pool' + (p.number ?? p.id);\n            const dev = devices[id] || { 'id': id, 'family': 'pool' };\n            const groups = Array.isArray(p.raidGroups) ? p.raidGroups : [];\n            dev.name = 'Stockage ' + (p.number ?? '');\n            dev.model = String(p.preferLevel || '').toUpperCase();\n            dev.problem = p.status !== 'fullyOperational' || groups.some(g => Number(g.currentProtection) < Number(g.expectedProtection));\n            dev.usage = Number(p.capacity) > 0 ? Math.round(Number(p.usage) / Number(p.capacity) * 1000) / 10 : undefined;\n            dev.status = p.status || '';\n            dev.updated = now;\n            devices[id] = dev;\n            send.push(id);\n        }\n\n        // disks: problem when Drive does not see them optimal or names a risk\n        for (const d of storage.disks) {\n            if (typeof d !== 'object' || d.state === 'empty' || d.slotId === undefined) {\n\n                continue;\n            }\n            const id = 'disk' + d.slotId;\n            const dev = devices[id] || { 'id': id, 'family': 'disk' };\n            dev.name = 'Disque ' + d.slotId;\n            dev.model = d.model || '';\n            dev.problem = d.state !== 'optimal' || (Array.isArray(d.riskReasons) && d.riskReasons.length > 0);\n            dev.temperature = typeof d.temperature === 'number' ? d.temperature : undefined;\n            dev.status = d.state || '';\n            dev.updated = now;\n            devices[id] = dev;\n            send.push(id);\n        }\n\n        global.set('devices', devices, 'memoryOnly');\n        context.set('error', '', 'memoryOnly');\n        const pb = send.filter(id => devices[id].problem === true).length;\n        node.status(pb > 0 ? { 'fill': 'red', 'shape': 'dot', 'text': pb + ' alerte(s) de stockage' } : { 'fill': 'green', 'shape': 'dot', 'text': pools.length + ' stockage(s), ' + storage.disks.filter(d => d.state !== 'empty').length + ' disques' });\n\n        node.send([send.map(id => ({ 'topic': id, 'payload': id })), Object.keys(devices).length !== known ? { 'topic': 'discovery', 'payload': '' } : null, null]);\n        if (!run.booted) {\n            run.booted = true;\n            node.send([null, null, { 'payload': 'nas' }]);\n        }\n    } catch (e) {\n        if (lib.state('nas').status === 'ok') {\n            lib.fail('nas', 'error', e.message);\n        }\n        node.status({ 'fill': 'red', 'shape': 'ring', 'text': String(e.message).slice(0, 60) });\n        // same error again: not repeated in the log\n            if (context.get('error', 'memoryOnly') !== e.message) {\n                context.set('error', e.message, 'memoryOnly');\n                node.warn('NAS : ' + e.message);\n            }\n    } finally {\n        run.busy = false;\n        context.set('run', run, 'memoryOnly');\n    }\n})();\n\nreturn null;\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 760,
+        "wires": [
+            [
+                "9cf40334760a2714"
+            ],
+            [
+                "9c83061094a6a338"
+            ],
+            [
+                "ae3fb5d937433084"
+            ]
+        ],
+        "g": "12f898fc7821d5cb"
+    },
+    {
+        "id": "9cf40334760a2714",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - nas - publish",
+        "mode": "link",
+        "links": [
+            "9d3c7fa717e2c2f5"
+        ],
+        "x": 570,
+        "y": 720,
+        "wires": [],
+        "g": "12f898fc7821d5cb"
+    },
+    {
+        "id": "9c83061094a6a338",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - nas - discovery",
+        "mode": "link",
+        "links": [
+            "b898845c38151a25"
+        ],
+        "x": 570,
+        "y": 760,
+        "wires": [],
+        "g": "12f898fc7821d5cb"
+    },
+    {
+        "id": "ae3fb5d937433084",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - nas - boot",
+        "mode": "link",
+        "links": [
+            "e8ff24371aabefee"
+        ],
+        "x": 570,
+        "y": 800,
+        "wires": [],
+        "g": "12f898fc7821d5cb"
+    },
+    {
+        "id": "c75db5720267c926",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "30 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "20",
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 900,
+        "wires": [
+            [
+                "88e6096b00da20bf"
+            ]
+        ],
+        "g": "de00370d816da60d"
+    },
+    {
+        "id": "88e6096b00da20bf",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "fault",
+        "func": "// Fault of each console: 1 when not configured, certificate refused, login refused,\n// or without valid read for a while (Protect: real time websocket closed for more than 2 minutes)\n// output 1: publish (topic = device id) / output 2: discovery (new device)\n\nconst lib = global.get('lib', 'memoryOnly');\nif (typeof lib !== 'object') {\n\n    return null;\n}\n\nconst devices = global.get('devices', 'memoryOnly') || {};\nconst now = Date.now();\nlet start = context.get('start');\nif (typeof start !== 'number') {\n    start = now;\n    context.set('start', start);\n}\n\nconst interval = Math.max(10, Number(global.get('mqtt.interval', 'default')) || 30) * 1000;\nconst nasInterval = Math.max(60, Number(global.get('mqtt.nas_interval', 'default')) || 300) * 1000;\n\nlet discovery = false;\nlet faults = [];\n\nfunction check(id, console, model, name, timeout, extra) {\n    if (typeof devices[id] !== 'object') {\n        devices[id] = { 'id': id, 'family': id, 'name': name, 'model': model };\n        discovery = true;\n    }\n    const dev = devices[id];\n    const st = lib.state(console);\n    const last = typeof dev.updated === 'number' ? dev.updated : start;\n    dev.fault = st.status !== 'ok' || now - last > timeout || extra === true;\n    // the console answers again but this application was not read yet after a start\n    if (st.status === 'ok' && typeof dev.updated !== 'number' && now - start < timeout) {\n        dev.fault = false;\n    }\n    if (dev.fault) {\n        faults.push(name);\n    }\n    node.send([{ 'topic': id, 'payload': id }, null]);\n}\n\nconst unifi = lib.cfg('unifi');\nif (unifi.host !== '') {\n    check('network', 'unifi', 'UniFi Network', 'Réseau', Math.max(3 * interval, 120000));\n\n    if (typeof devices.protect === 'object' || lib.state('unifi').status !== 'ok') {\n        // real time closed for more than 2 minutes\n        let closed = context.get('closed');\n        const live = (devices.protect || {}).live === true;\n        if (live) {\n            closed = 0;\n        } else if (!closed) {\n            closed = now;\n        }\n        context.set('closed', closed);\n        check('protect', 'unifi', 'UniFi Protect', 'Protect', 900000, !live && now - closed > 120000 && now - start > 120000);\n    }\n}\n\nif (lib.cfg('nas').host !== '') {\n    check('nas', 'nas', 'UNAS', 'NAS', Math.max(3 * nasInterval, 900000));\n}\n\nglobal.set('devices', devices, 'memoryOnly');\nnode.status(faults.length > 0 ? { 'fill': 'red', 'shape': 'ring', 'text': 'défaut : ' + faults.join(', ') } : { 'fill': 'green', 'shape': 'dot', 'text': 'ok' });\n\nreturn [null, discovery ? { 'topic': 'discovery', 'payload': '' } : null];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 900,
+        "wires": [
+            [
+                "fe690cb0c63b3c74"
+            ],
+            [
+                "ca10983ec4c61d42"
+            ]
+        ],
+        "g": "de00370d816da60d"
+    },
+    {
+        "id": "fe690cb0c63b3c74",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - fault - publish",
+        "mode": "link",
+        "links": [
+            "9d3c7fa717e2c2f5"
+        ],
+        "x": 570,
+        "y": 880,
+        "wires": [],
+        "g": "de00370d816da60d"
+    },
+    {
+        "id": "ca10983ec4c61d42",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - fault - discovery",
+        "mode": "link",
+        "links": [
+            "b898845c38151a25"
+        ],
+        "x": 570,
+        "y": 920,
+        "wires": [],
+        "g": "de00370d816da60d"
+    },
+    {
+        "id": "e8ff24371aabefee",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - boot",
+        "links": [
+            "3c50468eac9df25b",
+            "805a08dcda3d6149",
+            "ae3fb5d937433084"
+        ],
+        "x": 150,
+        "y": 1000,
+        "wires": [
+            [
+                "cd0326d9dc1cb062"
+            ]
+        ],
+        "g": "95606d2bf59d844b"
+    },
+    {
+        "id": "cd0326d9dc1cb062",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "boot done",
+        "func": "// End of the startup pile: once every configured application gave its first values\n// (the startup announcement ends anyway after 60 s)\n// output 1: 'done' to the startup announcement\n\nconst lib = global.get('lib', 'memoryOnly');\nif (typeof lib !== 'object') {\n\n    return null;\n}\n\nlet got = context.get('got', 'memoryOnly') || {};\ngot[msg.payload] = true;\ncontext.set('got', got, 'memoryOnly');\n\nlet expected = [];\nif (lib.cfg('unifi').configured) {\n    expected.push('network', 'protect');\n}\nif (lib.cfg('nas').configured) {\n    expected.push('nas');\n}\n\nif (expected.every(x => got[x] === true)) {\n\n    return { 'payload': 'done' };\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1000,
+        "wires": [
+            [
+                "fa39b12876c3e005"
+            ]
+        ],
+        "g": "95606d2bf59d844b"
+    },
+    {
+        "id": "fa39b12876c3e005",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - boot - done",
+        "mode": "link",
+        "links": [
+            "a1d10f8fd619dadc"
+        ],
+        "x": 570,
+        "y": 1000,
+        "wires": [],
+        "g": "95606d2bf59d844b"
+    },
+    {
+        "id": "9d3c7fa717e2c2f5",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - publish",
+        "links": [
+            "ba6a0db493644329",
+            "fd2eca0362830a8b",
+            "9cf40334760a2714",
+            "fe690cb0c63b3c74"
+        ],
+        "x": 150,
+        "y": 1100,
+        "wires": [
+            [
+                "145c7fb0bd7366db"
+            ]
+        ],
+        "g": "739fc41d720e44bd"
+    },
+    {
+        "id": "145c7fb0bd7366db",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "mqtt",
+        "func": "// Publish changed values of a device to DKNR MQTT topic: topic / get / unifi / id / entity\n\nconst enabled = global.get('mqtt.enabled', 'default') || false;\nconst topic = global.get('mqtt.topic', 'default') || '';\nconst describe = global.get('describe', 'memoryOnly') || {};\nconst devices = global.get('devices', 'memoryOnly') || {};\nconst source = 'unifi';\nconst id = msg.topic;\nconst dev = devices[id];\n\nif (!enabled || topic === '' || typeof dev !== 'object') {\n\n    return;\n}\n\nfunction value(dev, def) {\n    const raw = dev[def[10]];\n    if (raw === undefined || raw === null || raw === '') {\n\n        return undefined;\n    }\n    if (def[3] === 'enum') {\n\n        // DKNR value is the key, labels are in discovery options\n        return typeof def[6][String(raw)] === 'string' ? String(raw) : undefined;\n    }\n    if (def[3] === 'binary') {\n\n        return raw === true || raw === 1 ? 1 : 0;\n    }\n    if (def[3] === 'number') {\n        const n = Number(raw);\n\n        return isNaN(n) ? undefined : n;\n    }\n\n    return raw;\n}\n\nconst control = (describe.control || {})[dev.family] || {};\n\nfor (const k in control) {\n    const v = value(dev, control[k]);\n    if (v === undefined) {\n\n        continue;\n    }\n\n    const last = 'last[\"' + id + '_' + control[k][1] + '\"]';\n    if (flow.get(last, 'memoryOnly') === v) {\n\n        continue;\n    }\n    flow.set(last, v, 'memoryOnly');\n\n    node.send({\n        'topic': [topic, 'get', source, id, control[k][1]].join('/'),\n        'payload': v,\n        'qos': 0,\n        'retain': true\n    });\n}\n\nreturn;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1100,
+        "wires": [
+            [
+                "eed88956dce2fb67"
+            ]
+        ],
+        "g": "739fc41d720e44bd"
+    },
+    {
+        "id": "eed88956dce2fb67",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - publish - mqtt",
+        "mode": "link",
+        "links": [
+            "d5bdaec879cbd196"
+        ],
+        "x": 570,
+        "y": 1100,
+        "wires": [],
+        "g": "739fc41d720e44bd"
+    },
+    {
+        "id": "b898845c38151a25",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - discovery",
+        "links": [
+            "ca5c502dcbc1ee15",
+            "4ed7d45ceece32b6",
+            "96497b4602d7415f",
+            "9c83061094a6a338",
+            "ca10983ec4c61d42",
+            "e1f5a2f34ef15cd8"
+        ],
+        "x": 150,
+        "y": 1200,
+        "wires": [
+            [
+                "dfb0916bb4ebb2e3"
+            ]
+        ],
+        "g": "20d8ece21de22d70"
+    },
+    {
+        "id": "c23ed6dd954a279a",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "custom - discovery",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "45",
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 1250,
+        "wires": [
+            [
+                "dfb0916bb4ebb2e3"
+            ]
+        ],
+        "g": "20d8ece21de22d70"
+    },
+    {
+        "id": "dfb0916bb4ebb2e3",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "discovery",
+        "func": "// Publish DKNR discovery and Home Assistant MQTT discovery of all known devices\n// several readings ask for it at start: published once, 2 s after the last request\n\nconst timer = context.get('timer', 'memoryOnly');\nif (timer) {\n    clearTimeout(timer);\n}\ncontext.set('timer', setTimeout(() => {\n    context.set('timer', null, 'memoryOnly');\n    run();\n}, 2000), 'memoryOnly');\n\nreturn;\n\nfunction run() {\n\n    const enabled = global.get('mqtt.enabled', 'default') || false;\n    const topic = global.get('mqtt.topic', 'default') || '';\n    const discovery = global.get('mqtt.homeassistant', 'default') || '';\n    const devices = global.get('devices', 'memoryOnly') || {};\n    const describe = global.get('describe', 'memoryOnly') || {};\n    const source = 'unifi';\n\n    // Options labels in the language of the MQTT configuration\n    const lang = global.get('mqtt.lang', 'default') || 'fr';\n    const words = (describe.translate || {})[lang] || {};\n    const tr = s => typeof s === 'string' && typeof words[s] === 'string' ? words[s] : s;\n    // Home Assistant template mapping a value with a dictionary\n    const haMap = m => '{{ ' + JSON.stringify(m) + '[value] | default(value) }}';\n\n    if (!enabled || topic === '') {\n\n        return;\n    }\n\n    // Values are published again after a discovery\n    flow.set('last', {}, 'memoryOnly');\n\n    // Source definition\n    node.send({\n        'topic': [topic, 'discovery', source].join('/'),\n        'payload': describe.app,\n        'qos': 0,\n        'retain': true\n    });\n\n    function value(dev, def) {\n        const raw = dev[def[10]];\n        if (raw === undefined || raw === null || raw === '') {\n\n            return undefined;\n        }\n        if (def[3] === 'enum') {\n\n            return def[6][String(raw)];\n        }\n        if (def[3] === 'binary') {\n\n            return raw === true || raw === 1 ? 1 : 0;\n        }\n        if (def[3] === 'number') {\n            const n = Number(raw);\n\n            return isNaN(n) ? undefined : n;\n        }\n\n        return raw;\n    }\n\n    for (const id in devices) {\n        const dev = devices[id];\n        const control = (describe.control || {})[dev.family] || {};\n\n        const device = {\n            'identifiers': [\n                ['dknr', source, id].join('_')\n            ],\n            'manufacturer': 'Ubiquiti',\n            'model': dev.model || 'UniFi',\n            'name': 'UniFi ' + (dev.name || id)\n        };\n\n        // Device definition\n        node.send({\n            'topic': [topic, 'discovery', source, id].join('/'),\n            'payload': {\n                'name': dev.name,\n            },\n            'qos': 0,\n            'retain': true\n        });\n\n        for (const k in control) {\n            const def = control[k];\n            const key = def[1];\n\n            // enum options: key => translated label\n            let options = {};\n            if (def[3] === 'enum') {\n                for (const o in def[6]) {\n                    options[o] = tr(def[6][o]);\n                }\n            }\n\n            // only entities available on this device (commands are always available)\n            if (def[2] !== 'command' && value(dev, def) === undefined) {\n\n                continue;\n            }\n\n            // dknr\n            node.send({\n                'topic': [topic, 'discovery', source, id, key].join('/'),\n                'payload': {\n                    'name': def[0],\n                    'group': def[2],\n                    'type': def[3],\n                    'unit': def[4],\n                    'value': def[3] === 'binary' ? (def[5] ? 1 : 0) : def[5],\n                    'options': options\n                },\n                'qos': 0,\n                'retain': true\n            });\n\n            // ha\n            if (discovery === '') {\n\n                continue;\n            }\n\n            let payload = {\n                'unique_id': ['dknr', source, id, key].join('_'),\n                'name': def[0],\n                'state_topic': [topic, 'get', source, id, key].join('/'),\n                'device': device\n            };\n\n            if (def[7] === 'sensor') {\n                if (def[4] !== '') {\n                    payload.unit_of_measurement = def[4];\n                }\n                if (def[8] !== '') {\n                    payload.state_class = def[8];\n                }\n                if (def[9] !== '') {\n                    payload.device_class = def[9];\n                }\n                if (def[9] === 'enum') {\n                    payload.options = [...new Set(Object.values(options))];\n                    payload.value_template = haMap(options);\n                }\n                if (['latency', 'clients'].includes(key) || (key === 'temperature' && ['gateway', 'switch', 'ap', 'nas'].includes(dev.family))) {\n                    payload.entity_category = 'diagnostic';\n                }\n            }\n            else if (def[7] === 'binary_sensor') {\n                payload.payload_on = '1';\n                payload.payload_off = '0';\n                if (def[9] !== '') {\n                    payload.device_class = def[9];\n                }\n                if (['update'].includes(def[9]) || (def[9] === 'connectivity' && key !== 'internet')) {\n                    payload.entity_category = 'diagnostic';\n                }\n            }\n            else if (def[7] === 'select') {\n                payload.command_topic = [topic, 'set', source, id, key].join('/');\n                // by label, DKNR value is the key\n                let reverse = {};\n                for (const o in options) {\n                    reverse[options[o]] = o;\n                }\n                payload.options = Object.values(options);\n                payload.value_template = haMap(options);\n                payload.command_template = haMap(reverse);\n            }\n            else {\n\n                continue;\n            }\n\n            node.send({\n                'topic': [discovery, def[7], source, id + '_' + key, 'config'].join('/'),\n                'payload': payload,\n                'qos': 0,\n                'retain': true\n            });\n        }\n    }\n\n    return;\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1200,
+        "wires": [
+            [
+                "416dae92a8daa0ed"
+            ]
+        ],
+        "g": "20d8ece21de22d70"
+    },
+    {
+        "id": "416dae92a8daa0ed",
+        "type": "delay",
+        "z": "48135a54600713e8",
+        "name": "20ms",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "50",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 520,
+        "y": 1200,
+        "wires": [
+            [
+                "e3bf3fdd364dd194"
+            ]
+        ],
+        "g": "20d8ece21de22d70"
+    },
+    {
+        "id": "e3bf3fdd364dd194",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom_discovery",
+        "mode": "link",
+        "links": [
+            "d5bdaec879cbd196"
+        ],
+        "x": 680,
+        "y": 1200,
+        "wires": [],
+        "g": "20d8ece21de22d70"
+    },
+    {
+        "id": "abc3e6e02ff4c354",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "reset",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 03 * * *",
+        "once": false,
+        "onceDelay": "0.1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 1300,
+        "wires": [
+            [
+                "d51bc5642ef9aaf5"
+            ]
+        ],
+        "g": "f0c1b8fe331b816d"
+    },
+    {
+        "id": "d51bc5642ef9aaf5",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "data",
+        "func": "flow.set('last', { }, 'memoryOnly');\n\nreturn;\n",
+        "outputs": 0,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1300,
+        "wires": [],
+        "g": "f0c1b8fe331b816d"
+    },
+    {
+        "id": "95ea60fe773e266c",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - port - in",
+        "links": [
+            "25ce94531dd6fbe4"
+        ],
+        "x": 150,
+        "y": 1400,
+        "wires": [
+            [
+                "613c54e8177df59d"
+            ]
+        ],
+        "g": "efed8836e34038a7"
+    },
+    {
+        "id": "613c54e8177df59d",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "control in",
+        "func": "// DKNR commands: topic / set / unifi / id / refresh (read now, network and NAS)\n// A retained command is ignored.\n// output 1: 'now' to readings\n\nif (msg.retain === true) {\n\n    return null;\n}\n\nconst parts = String(msg.topic || '').split('/');\nif (parts.length < 5 || parts[parts.length - 1] !== 'refresh') {\n\n    return null;\n}\n\nconst limit = context.get('limit') || 0;\nif (Date.now() - limit < 20000) {\n\n    return null;\n}\ncontext.set('limit', Date.now());\n\nreturn { 'topic': 'now', 'payload': 'refresh' };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1400,
+        "wires": [
+            [
+                "8e2e8d766a762e16"
+            ]
+        ],
+        "g": "efed8836e34038a7"
+    },
+    {
+        "id": "8e2e8d766a762e16",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - port - now",
+        "mode": "link",
+        "links": [
+            "f8d6693c91f38b82"
+        ],
+        "x": 570,
+        "y": 1400,
+        "wires": [],
+        "g": "efed8836e34038a7"
+    },
+    {
+        "id": "42ae67c19e3e3682",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - detail",
+        "links": [
+            "d0ee4b417bfa2bb7",
+            "ddab942f6d49a661"
+        ],
+        "x": 150,
+        "y": 1520,
+        "wires": [
+            [
+                "177fbc605a1dad04"
+            ]
+        ],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "b0b1675239852644",
+        "type": "inject",
+        "z": "48135a54600713e8",
+        "name": "10 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 1570,
+        "wires": [
+            [
+                "177fbc605a1dad04"
+            ]
+        ],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "177fbc605a1dad04",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "render",
+        "func": "// Etat page: consoles (connection, certificate, key exchange) and every device read\n// output 1: table\n\nconst lib = global.get('lib', 'memoryOnly');\nconst describe = global.get('describe', 'memoryOnly') || {};\nconst devices = global.get('devices', 'memoryOnly') || {};\nconst zone = { 'timeZone': env.get('TZ') || 'Europe/Paris' };\nconst families = describe.families || {};\n\nconst STATUS = {\n    'init': 'En attente',\n    'config': 'Non configuré',\n    'pin': 'Certificat refusé',\n    'login': 'Connexion refusée',\n    'error': 'Erreur',\n    'ok': 'Connecté'\n};\n\nlet rows = [];\nfunction add(lbl, val) {\n    if (val !== undefined && val !== null && val !== '') {\n        rows.push({ 'lbl': lbl, 'val': String(val) });\n    }\n}\n\nfunction time(t) {\n\n    return typeof t === 'number' && t > 0 ? new Date(t).toLocaleString('fr-FR', zone) : '';\n}\n\nif (typeof lib === 'object') {\n    for (const name of ['unifi', 'nas']) {\n        const i = lib.info(name);\n        if (i.host === '' && name === 'nas') {\n\n            continue;\n        }\n        add(i.label, (STATUS[i.status] || i.status) + (i.error !== '' ? ' : ' + i.error : ''));\n        add('Adresse', i.host);\n        add('Certificat vu', i.fingerprint);\n        if (i.fingerprint !== '' && !i.pinned) {\n            add('A épingler', 'copiez cette empreinte dans DKNR_' + (name === 'unifi' ? 'UNIFI' : 'NAS') + '_FINGERPRINT');\n        }\n        if (i.group !== '') {\n            add('Echange de clés', i.group + (i.pq ? ' (hybride post-quantique)' : ' (classique)') + (i.protocol ? ', ' + i.protocol : ''));\n        }\n        add('Dernière lecture', time(i.lastOk));\n    }\n    if (!/MLKEM/.test(lib.curves)) {\n        add('TLS', 'Node.js ne propose pas d\\'échange de clés post-quantique');\n    }\n}\n\nfunction value(dev, def) {\n    const raw = dev[def[10]];\n    if (raw === undefined || raw === null || raw === '') {\n\n        return undefined;\n    }\n    if (def[3] === 'binary') {\n\n        return raw === true || raw === 1 ? 'Oui' : 'Non';\n    }\n\n    return raw + (def[4] !== '' ? ' ' + def[4] : '');\n}\n\nconst order = Object.keys(families);\nconst ids = Object.keys(devices).sort((a, b) => {\n    const fa = order.indexOf(devices[a].family);\n    const fb = order.indexOf(devices[b].family);\n\n    return fa !== fb ? fa - fb : String(devices[a].name).localeCompare(String(devices[b].name));\n});\n\nfor (const id of ids) {\n    const dev = devices[id];\n    const control = (describe.control || {})[dev.family] || {};\n    let parts = [];\n    for (const k in control) {\n        const v = value(dev, control[k]);\n        if (v !== undefined) {\n            parts.push(control[k][0] + ' ' + v);\n        }\n    }\n    const fam = families[dev.family] || dev.family;\n    add(fam === dev.name ? fam : fam + ' ' + (dev.name || id), parts.join(', ') + ' [' + id + ']');\n}\n\nreturn { 'payload': rows };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1520,
+        "wires": [
+            [
+                "73cab565377b656a"
+            ]
+        ],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "73cab565377b656a",
+        "type": "ui-table",
+        "z": "48135a54600713e8",
+        "group": "b09d9ef9b02ee744",
+        "name": "custom - detail - table",
+        "label": "",
+        "order": 1,
+        "width": "9",
+        "height": 0,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": false,
+        "showSearch": false,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [
+            {
+                "title": "",
+                "key": "lbl",
+                "keyType": "key",
+                "type": "text",
+                "width": "35%",
+                "align": "end"
+            },
+            {
+                "title": "",
+                "key": "val",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            }
+        ],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "x": 560,
+        "y": 1520,
+        "wires": [
+            []
+        ],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "f18638a379153919",
+        "type": "ui-button",
+        "z": "48135a54600713e8",
+        "group": "b09d9ef9b02ee744",
+        "name": "custom - detail - refresh",
+        "label": "Actualiser",
+        "order": 2,
+        "width": "9",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "refresh",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 150,
+        "y": 1620,
+        "wires": [
+            [
+                "83cf71b4e159e101"
+            ]
+        ],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "83cf71b4e159e101",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "refresh",
+        "func": "// read network and NAS now, then show\nsetTimeout(() => node.send([null, { 'payload': '' }]), 3000);\n\nreturn [{ 'topic': 'now', 'payload': 'ui' }, null];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1620,
+        "wires": [
+            [
+                "b235fed1d99e5405"
+            ],
+            [
+                "177fbc605a1dad04"
+            ]
+        ],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "b235fed1d99e5405",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - detail - now",
+        "mode": "link",
+        "links": [
+            "f8d6693c91f38b82"
+        ],
+        "x": 560,
+        "y": 1620,
+        "wires": [],
+        "g": "311bca3e5f56b0bd"
+    },
+    {
+        "id": "077fb23eafda84ad",
+        "type": "link in",
+        "z": "48135a54600713e8",
+        "name": "custom - presence",
+        "links": [
+            "d0ee4b417bfa2bb7",
+            "ddab942f6d49a661",
+            "72a7a3a9f445356d"
+        ],
+        "x": 150,
+        "y": 1720,
+        "wires": [
+            [
+                "21fce6cfa02b865d"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "21fce6cfa02b865d",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "render",
+        "func": "// Présence page: connected clients to choose from, followed phones\n// output 1: dropdown of clients / output 2: table of followed phones / output 3: dropdown of followed phones\n\nconst clients = flow.get('clients', 'memoryOnly') || {};\nconst phones = global.get('phones', 'default') || {};\nconst devices = global.get('devices', 'memoryOnly') || {};\nconst departure = Number(global.get('mqtt.departure', 'default') ?? 600);\n\n// wireless clients first, then by name\nconst ids = Object.keys(clients).filter(id => typeof phones[id] !== 'object').sort((a, b) => {\n    if (clients[a].wired !== clients[b].wired) {\n\n        return clients[a].wired ? 1 : -1;\n    }\n\n    return String(clients[a].name).localeCompare(String(clients[b].name));\n});\n\nlet options = [{ 'label': '', 'value': '' }];\nfor (const id of ids) {\n    const c = clients[id];\n    options.push({\n        'label': c.name + ' - ' + c.mac + (c.wired ? ' (filaire)' : c.essid !== '' ? ' (' + c.essid + ')' : ''),\n        'value': id\n    });\n}\n\nlet rows = [];\nlet followed = [{ 'label': '', 'value': '' }];\nfor (const id of Object.keys(phones).sort((a, b) => String(phones[a].name).localeCompare(String(phones[b].name)))) {\n    const dev = devices['phone_' + id] || {};\n    rows.push({\n        'lbl': phones[id].name,\n        'val': (dev.presence === true ? 'Présent' : dev.presence === false ? 'Absent' : 'Inconnu') + ' - ' + id.match(/.{2}/g).join(':') + ' [phone_' + id + ']'\n    });\n    followed.push({ 'label': phones[id].name + ' - ' + id.match(/.{2}/g).join(':'), 'value': id });\n}\nif (rows.length === 0) {\n    rows.push({ 'lbl': 'Aucun téléphone suivi', 'val': 'choisissez un appareil connecté ci-dessus' });\n}\nrows.push({ 'lbl': 'Délai de départ', 'val': departure + ' s (page Configurer)' });\n\nflow.set('presence_select', '', 'memoryOnly');\nflow.set('presence_remove', '', 'memoryOnly');\n\nreturn [\n    { 'payload': '', 'options': options },\n    { 'payload': rows },\n    { 'payload': '', 'options': followed, 'class': followed.length > 1 ? '' : 'remove' }\n];\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1720,
+        "wires": [
+            [
+                "4ed2183697c8b71b"
+            ],
+            [
+                "71c0fd802c63f68b"
+            ],
+            [
+                "d6cba54a2e64ee98"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "4ed2183697c8b71b",
+        "type": "ui-dropdown",
+        "z": "48135a54600713e8",
+        "group": "d48047d8e65476e7",
+        "name": "custom - presence - clients",
+        "label": "Appareil connecté",
+        "tooltip": "",
+        "order": 1,
+        "width": "4",
+        "height": "1",
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "",
+                "value": "",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 580,
+        "y": 1680,
+        "wires": [
+            [
+                "5e29807221b73e64"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "5e29807221b73e64",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "select",
+        "func": "// A connected client is chosen: prefill the name form\n// output 1: form\n\nconst clients = flow.get('clients', 'memoryOnly') || {};\nconst id = String(msg.payload || '');\n\nflow.set('presence_select', id, 'memoryOnly');\n\nif (id === '' || typeof clients[id] !== 'object') {\n\n    return { 'payload': { 'name': '' } };\n}\n\nreturn { 'payload': { 'name': String(clients[id].name).slice(0, 40) } };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 790,
+        "y": 1680,
+        "wires": [
+            [
+                "2f4349517847c2ae"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "2f4349517847c2ae",
+        "type": "ui-form",
+        "z": "48135a54600713e8",
+        "name": "ui - presence - form",
+        "group": "d48047d8e65476e7",
+        "label": "",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Nom du téléphone",
+                "key": "name",
+                "type": "text",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "name": ""
+        },
+        "submit": "Suivre",
+        "cancel": "",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [],
+        "x": 990,
+        "y": 1680,
+        "wires": [
+            [
+                "f0c50debf3797a1b"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "f0c50debf3797a1b",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "add",
+        "func": "// Follow the chosen client as a phone\n// output 1: refresh page / output 2: read network now / output 3: discovery / output 4: notification\n\nconst id = flow.get('presence_select', 'memoryOnly') || '';\nconst name = String((msg.payload || {}).name || '').trim();\nlet phones = global.get('phones', 'default') || {};\n\nif (id === '') {\n\n    return [null, null, null, { 'payload': 'Choisissez d\\'abord un appareil connecté' }];\n}\nif (name === '' || name.length > 40) {\n\n    return [null, null, null, { 'payload': 'Nom invalide (40 caractères maximum)' }];\n}\n\nphones[id] = { 'name': name };\nglobal.set('phones', phones, 'default');\n\n// seen now, present at once\nlet seen = flow.get('seen', 'memoryOnly') || {};\nseen[id] = Date.now();\nflow.set('seen', seen, 'memoryOnly');\n\nreturn [{ 'payload': '' }, { 'topic': 'now', 'payload': 'presence' }, { 'topic': 'discovery', 'payload': '' }, { 'payload': 'Téléphone suivi : ' + name }];\n",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1190,
+        "y": 1680,
+        "wires": [
+            [
+                "72a7a3a9f445356d"
+            ],
+            [
+                "4b6e982b7fcbcf46"
+            ],
+            [
+                "e1f5a2f34ef15cd8"
+            ],
+            [
+                "d2d52ac80369e7b7"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "71c0fd802c63f68b",
+        "type": "ui-table",
+        "z": "48135a54600713e8",
+        "group": "d08cb4af5491edeb",
+        "name": "custom - presence - table",
+        "label": "",
+        "order": 1,
+        "width": "5",
+        "height": 0,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": false,
+        "showSearch": false,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [
+            {
+                "title": "",
+                "key": "lbl",
+                "keyType": "key",
+                "type": "text",
+                "width": "35%",
+                "align": "end"
+            },
+            {
+                "title": "",
+                "key": "val",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            }
+        ],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "x": 580,
+        "y": 1720,
+        "wires": [
+            []
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "d6cba54a2e64ee98",
+        "type": "ui-dropdown",
+        "z": "48135a54600713e8",
+        "group": "d08cb4af5491edeb",
+        "name": "custom - presence - followed",
+        "label": "Téléphone à ne plus suivre",
+        "tooltip": "",
+        "order": 2,
+        "width": "5",
+        "height": "1",
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "",
+                "value": "",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 580,
+        "y": 1760,
+        "wires": [
+            [
+                "3f2d9fa4e9b873e7"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "f2fe766934f1d6e9",
+        "type": "ui-button",
+        "z": "48135a54600713e8",
+        "group": "d08cb4af5491edeb",
+        "name": "custom - presence - remove",
+        "label": "Ne plus suivre",
+        "order": 3,
+        "width": "5",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "delete",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "remove",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 580,
+        "y": 1800,
+        "wires": [
+            [
+                "3f2d9fa4e9b873e7"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "3f2d9fa4e9b873e7",
+        "type": "function",
+        "z": "48135a54600713e8",
+        "name": "remove",
+        "func": "// Stop following a phone, its MQTT topics are cleared (DKNR and Home Assistant)\n// input: dropdown choice (payload = id) or button (topic = remove)\n// output 1: refresh page / output 2: MQTT / output 3: notification\n\nif (msg.topic !== 'remove') {\n    flow.set('presence_remove', String(msg.payload || ''), 'memoryOnly');\n\n    return null;\n}\n\nconst id = flow.get('presence_remove', 'memoryOnly') || '';\nlet phones = global.get('phones', 'default') || {};\nlet devices = global.get('devices', 'memoryOnly') || {};\nconst enabled = global.get('mqtt.enabled', 'default') || false;\nconst topic = global.get('mqtt.topic', 'default') || '';\nconst ha = global.get('mqtt.homeassistant', 'default') || '';\n\nif (id === '' || typeof phones[id] !== 'object') {\n\n    return [null, null, { 'payload': 'Choisissez le téléphone à ne plus suivre' }];\n}\n\nconst name = phones[id].name;\nconst dev = 'phone_' + id;\ndelete phones[id];\ndelete devices[dev];\nglobal.set('phones', phones, 'default');\nglobal.set('devices', devices, 'memoryOnly');\nflow.set('last[\"' + dev + '_presence\"]', undefined, 'memoryOnly');\n\nlet out = [];\nif (enabled && topic !== '') {\n    for (const t of [\n        [topic, 'get', 'unifi', dev, 'presence'],\n        [topic, 'discovery', 'unifi', dev, 'presence'],\n        [topic, 'discovery', 'unifi', dev]\n    ]) {\n        out.push({ 'topic': t.join('/'), 'payload': '', 'retain': true, 'qos': 0 });\n    }\n    if (ha !== '') {\n        out.push({ 'topic': [ha, 'binary_sensor', 'unifi', dev + '_presence', 'config'].join('/'), 'payload': '', 'retain': true, 'qos': 0 });\n    }\n}\n\nreturn [{ 'payload': '' }, out, { 'payload': 'Téléphone retiré : ' + name }];\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 790,
+        "y": 1780,
+        "wires": [
+            [
+                "72a7a3a9f445356d"
+            ],
+            [
+                "98583b238bfb617c"
+            ],
+            [
+                "d2d52ac80369e7b7"
+            ]
+        ],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "72a7a3a9f445356d",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - presence - refresh",
+        "mode": "link",
+        "links": [
+            "077fb23eafda84ad"
+        ],
+        "x": 1390,
+        "y": 1640,
+        "wires": [],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "4b6e982b7fcbcf46",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - presence - now",
+        "mode": "link",
+        "links": [
+            "b0d564914013ed0e"
+        ],
+        "x": 1390,
+        "y": 1680,
+        "wires": [],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "e1f5a2f34ef15cd8",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - presence - discovery",
+        "mode": "link",
+        "links": [
+            "b898845c38151a25"
+        ],
+        "x": 1390,
+        "y": 1720,
+        "wires": [],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "98583b238bfb617c",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - presence - mqtt",
+        "mode": "link",
+        "links": [
+            "d5bdaec879cbd196"
+        ],
+        "x": 1000,
+        "y": 1780,
+        "wires": [],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "d2d52ac80369e7b7",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - presence - notify",
+        "mode": "link",
+        "links": [
+            "fc147ee782462bbe"
+        ],
+        "x": 1390,
+        "y": 1760,
+        "wires": [],
+        "g": "56bd7043948dc9d2"
+    },
+    {
+        "id": "d5e2ed00e3b4d9ea",
+        "type": "link out",
+        "z": "48135a54600713e8",
+        "name": "custom - detail - notify",
+        "mode": "link",
+        "links": [
+            "fc147ee782462bbe"
+        ],
+        "x": 760,
+        "y": 1620,
+        "wires": [],
+        "g": "311bca3e5f56b0bd"
+    }
+]

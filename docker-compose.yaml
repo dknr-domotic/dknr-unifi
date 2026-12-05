@@ -1,0 +1,51 @@
+# Required the following environement variables:
+# - DKNR_USERNAME
+# - DKNR_PASSWORD
+# - DKNR_SECRET
+# - DKNR_UNIFI_HOST, DKNR_UNIFI_USERNAME, DKNR_UNIFI_PASSWORD, DKNR_UNIFI_FINGERPRINT
+# Optional:
+# - DKNR_UNIFI_SITE (default: default)
+# - DKNR_NAS_HOST, DKNR_NAS_USERNAME, DKNR_NAS_PASSWORD, DKNR_NAS_FINGERPRINT
+#
+name: DKNRUniFi
+
+services:
+  dknr_unifi:
+    container_name: dknr_unifi
+    image: jcpd/dknr-unifi:latest
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+    environment:
+      TZ: Europe/Paris
+      DKNR_USERNAME: ${DKNR_USERNAME}
+      DKNR_PASSWORD: ${DKNR_PASSWORD}
+      DKNR_SECRET: ${DKNR_SECRET}
+      DKNR_UNIFI_HOST: ${DKNR_UNIFI_HOST}
+      DKNR_UNIFI_USERNAME: ${DKNR_UNIFI_USERNAME}
+      DKNR_UNIFI_PASSWORD: ${DKNR_UNIFI_PASSWORD}
+      DKNR_UNIFI_FINGERPRINT: ${DKNR_UNIFI_FINGERPRINT}
+      DKNR_NAS_HOST: ${DKNR_NAS_HOST}
+      DKNR_NAS_USERNAME: ${DKNR_NAS_USERNAME}
+      DKNR_NAS_PASSWORD: ${DKNR_NAS_PASSWORD}
+      DKNR_NAS_FINGERPRINT: ${DKNR_NAS_FINGERPRINT}
+    ports:
+      - 1880:1880
+    volumes:
+      - dknr_unifi:/data
+    healthcheck:
+      test: timeout 10s bash -c ':> /dev/tcp/127.0.0.1/1880' || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "20m"
+        max-file: "5"
+volumes:
+  dknr_unifi:

@@ -1,0 +1,14 @@
+{
+    "name": "dknr-unifi",
+    "description": "DKNR UniFi",
+    "version": "0.1",
+    "dependencies": {
+        "@flowfuse/node-red-dashboard": "1.37.0"
+    },
+    "node-red": {
+        "settings": {
+            "flowFile": "flows.json",
+            "credentialsFile": "flows_cred.json"
+        }
+    }
+}
