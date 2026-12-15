@@ -103,7 +103,7 @@ UniFi Protect n'est pas lu à intervalle : ses changements arrivent en temps ré
 
 ### Photos des caméras
 
-La photo actuelle d'une caméra est disponible sur `http://<ip du serveur docker>:1880/snapshot/cam_<mac>` (image JPEG, 640 pixels de large par défaut, `?w=` de 320 à 1920). C'est UniFi Protect qui la fournit, demandée avec la même session et le même certificat épinglé que les lectures. Il n'y a ni flux vidéo, ni image dans MQTT.
+La photo actuelle d'une caméra est disponible sur `http://<ip du serveur docker>:1880/snapshot/cam_<mac>` (image JPEG, 1280 pixels de large par défaut, `?w=` de 320 à 1920). C'est UniFi Protect qui la fournit, demandée avec la même session et le même certificat épinglé que les lectures. Il n'y a ni flux vidéo, ni image dans MQTT.
 
 * **Cache** : une photo est gardée 3 secondes par caméra et par largeur, et une seule demande à la fois part vers Protect pour une caméra : la rafraîchir plus souvent ne sert à rien.
 * **DKNR_PUBLIC_URL** : adresse de ce serveur vue par votre domotique, sans `/` final (par exemple `http://192.168.1.10:1880`). Si elle est donnée, chaque entité de chaque caméra contient le champ `snapshot` avec l'adresse complète de sa photo dans la discovery DKNR (pas dans celle de Home Assistant).
