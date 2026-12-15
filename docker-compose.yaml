@@ -6,6 +6,8 @@
 # Optional:
 # - DKNR_UNIFI_SITE (default: default)
 # - DKNR_NAS_HOST, DKNR_NAS_USERNAME, DKNR_NAS_PASSWORD, DKNR_NAS_FINGERPRINT
+# - DKNR_PUBLIC_URL (camera photos announced in discovery, ex: http://192.168.1.10:1880)
+# - DKNR_SNAPSHOT_TOKEN (token required to read the camera photos)
 #
 name: DKNRUniFi
 
@@ -32,6 +34,8 @@ services:
       DKNR_NAS_USERNAME: ${DKNR_NAS_USERNAME}
       DKNR_NAS_PASSWORD: ${DKNR_NAS_PASSWORD}
       DKNR_NAS_FINGERPRINT: ${DKNR_NAS_FINGERPRINT}
+      # DKNR_PUBLIC_URL: ${DKNR_PUBLIC_URL}
+      # DKNR_SNAPSHOT_TOKEN: ${DKNR_SNAPSHOT_TOKEN}
     ports:
       - 1880:1880
     volumes:

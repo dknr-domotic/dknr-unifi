@@ -26,6 +26,7 @@ La documentation détaillée est sur [dknr-domotic.github.io](https://dknr-domot
 - **Appareils réseau** : passerelle, switchs et bornes Wi-Fi connectés, mise à jour disponible, température.
 - **Présence des téléphones** sur le Wi-Fi, avec délai de départ réglable et réaction immédiate grâce aux événements de la console.
 - **Caméras UniFi Protect** en temps réel : connexion, mouvement, détections intelligentes (personne, véhicule, animal) quand la caméra les fournit.
+- **Photos des caméras** à la demande (une image JPEG, pas de flux vidéo), pour l'afficher dans votre domotique.
 - **NAS UniFi Drive** : température, mise à jour disponible, occupation, état des espaces de stockage et des disques.
 - **Défaut par console** (réseau, Protect, NAS) pour servir d'alerte dans votre domotique.
 - **Support Home-Assistant Discovery**.
@@ -72,6 +73,7 @@ Utilisez le fichier docker-compose.yaml à la racine du dépôt en fournissant l
 * **DKNR_UNIFI_FINGERPRINT** : empreinte SHA-256 du certificat de la console (avec ou sans `:`).
 * **DKNR_UNIFI_SITE** : site UniFi Network, `default` si absent.
 * **DKNR_NAS_HOST**, **DKNR_NAS_USERNAME**, **DKNR_NAS_PASSWORD**, **DKNR_NAS_FINGERPRINT** : la même chose pour le NAS. Sans `DKNR_NAS_HOST`, le NAS n'est pas lu.
+* **DKNR_PUBLIC_URL** et **DKNR_SNAPSHOT_TOKEN** (optionnelles) : voir [Photos des caméras](#photos-des-caméras).
 
 Le tableau de bord est disponible sur `http://<ip du serveur docker>:1880/` et l'éditeur Node-RED sur `http://<ip du serveur docker>:1880/admin`.
 
@@ -98,6 +100,19 @@ Dans la page **Configurer** :
 * **Intervalle de lecture du NAS** : 300 secondes par défaut, 60 au minimum.
 
 UniFi Protect n'est pas lu à intervalle : ses changements arrivent en temps réel, et l'état complet est relu toutes les 5 minutes.
+
+### Photos des caméras
+
+La photo actuelle d'une caméra est disponible sur `http://<ip du serveur docker>:1880/snapshot/cam_<mac>` (image JPEG, 640 pixels de large par défaut, `?w=` de 320 à 1920). C'est UniFi Protect qui la fournit, demandée avec la même session et le même certificat épinglé que les lectures. Il n'y a ni flux vidéo, ni image dans MQTT.
+
+* **Cache** : une photo est gardée 3 secondes par caméra et par largeur, et une seule demande à la fois part vers Protect pour une caméra : la rafraîchir plus souvent ne sert à rien.
+* **DKNR_PUBLIC_URL** : adresse de ce serveur vue par votre domotique, sans `/` final (par exemple `http://192.168.1.10:1880`). Si elle est donnée, chaque entité de chaque caméra contient le champ `snapshot` avec l'adresse complète de sa photo dans la discovery DKNR (pas dans celle de Home Assistant).
+* **DKNR_SNAPSHOT_TOKEN** : si elle est donnée, la photo n'est rendue qu'avec l'en-tête `Authorization: Bearer <jeton>`, sinon la réponse est `401`. Sans jeton, toute machine du réseau local qui connaît l'adresse peut voir la photo.
+* **Réponses** : `404` pour une caméra inconnue, `503` quand Protect n'est pas encore lu, est en défaut ou refuse la photo (caméra déconnectée par exemple).
+* **Droits** : la photo demande à Protect le droit de voir les images de la caméra. Le rôle *Lecture seule* de Protect permet de voir les caméras en direct dans son interface et devrait suffire ; si la réponse est toujours `503` avec une erreur `HTTP 403` dans le journal, ce droit manque au compte.
+* **Caméras tierces** : pour une caméra ONVIF ajoutée à Protect (Reolink par exemple), la photo dépend de ce que Protect sait en tirer ; si Protect n'en donne pas, la réponse est `503`.
+
+La page **Etat** indique si les photos sont annoncées (`DKNR_PUBLIC_URL` donnée) et protégées par jeton.
 
 
 ## MQTT
@@ -137,6 +152,7 @@ Seules les entités réellement fournies par les consoles sont publiées.
 * Une connexion refusée met en pause les suivantes (1 minute, doublée à chaque refus jusqu'à 15 minutes), pour ne pas faire bloquer le compte par la console.
 * L'échange de clés hybride X25519MLKEM768 protège la session contre un déchiffrement futur par un ordinateur quantique, si la console l'accepte. Les certificats des consoles restent signés de façon classique ; l'épinglage de l'empreinte évite de dépendre d'une autorité de certification.
 * Le tableau de bord de ce projet n'est pas protégé par mot de passe : ne l'exposez pas en dehors de votre réseau local.
+* Les photos des caméras passent en HTTP non chiffré entre ce serveur et votre domotique, jeton compris : il protège d'un accès par erreur sur le réseau local, pas d'une écoute de ce réseau.
 
 
 ## A faire
