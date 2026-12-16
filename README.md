@@ -12,7 +12,7 @@
 
 Toutes les informations sont regroupées sur votre serveur MQTT, dans la même arborescence que les autres projets DKNR.
 
-Ce projet n'est ni édité ni soutenu par Ubiquiti. Il utilise l'API interne des consoles (celle de leur interface web), qui n'est pas publique et peut changer à chaque mise à jour.
+Ce projet n'est ni édité ni soutenu par Ubiquiti. Il utilise l'API interne des consoles (celle de leur interface web), qui n'est pas publique et peut changer à chaque mise à jour. Seules les photos des caméras peuvent passer par l'API officielle de Protect, si une clé d'API est donnée.
 
 La documentation détaillée est sur [dknr-domotic.github.io](https://dknr-domotic.github.io/sources/unifi/).
 
@@ -50,6 +50,12 @@ Créez sur chaque console un compte réservé à ce projet, avec **Restreindre �
 
 N'utilisez pas un compte d'un autre outil : chaque outil garde son propre compte, que vous pouvez désactiver sans toucher aux autres.
 
+### Clé d'API Protect (facultative)
+
+Elle sert uniquement à obtenir les [photos des caméras](#photos-des-caméras) en haute qualité. Créez-la sur la console UniFi OS, dans **Paramètres** › **Plan de contrôle** › **Intégrations** (*Settings › Control Plane › Integrations*, selon la version aussi dans les paramètres de UniFi Protect), en choisissant UniFi Protect si la console le demande : une clé réservée à ce projet, nommée par exemple `dknr-unifi`, que vous pouvez révoquer sans toucher aux autres outils. Le compte qui crée la clé doit avoir le droit de voir les caméras dans Protect ; la photo est la seule demande faite avec cette clé.
+
+La clé n'est affichée qu'une fois par la console : donnez-la dans la variable `DKNR_UNIFI_API_KEY`. Elle n'est ni enregistrée, ni affichée (la page **Etat** indique seulement si elle est donnée), ni écrite dans le journal.
+
 ### Empreinte des certificats
 
 Les consoles UniFi ont un certificat auto-signé. Son empreinte SHA-256 doit être donnée dans les variables `DKNR_UNIFI_FINGERPRINT` et `DKNR_NAS_FINGERPRINT`, par exemple avec :
@@ -73,9 +79,10 @@ Utilisez le fichier docker-compose.yaml à la racine du dépôt en fournissant l
 * **DKNR_UNIFI_FINGERPRINT** : empreinte SHA-256 du certificat de la console (avec ou sans `:`).
 * **DKNR_UNIFI_SITE** : site UniFi Network, `default` si absent.
 * **DKNR_NAS_HOST**, **DKNR_NAS_USERNAME**, **DKNR_NAS_PASSWORD**, **DKNR_NAS_FINGERPRINT** : la même chose pour le NAS. Sans `DKNR_NAS_HOST`, le NAS n'est pas lu.
+* **DKNR_UNIFI_API_KEY** (optionnelle) : clé d'API Protect de la console, voir [Clé d'API Protect](#clé-dapi-protect-facultative).
 * **DKNR_PUBLIC_URL** et **DKNR_SNAPSHOT_TOKEN** (optionnelles) : voir [Photos des caméras](#photos-des-caméras).
 
-Le tableau de bord est disponible sur `http://<ip du serveur docker>:1880/` et l'éditeur Node-RED sur `http://<ip du serveur docker>:1880/admin`.
+Le tableau de bord est disponible sur `http://<ip du serveur docker>:<port>/` et l'éditeur Node-RED sur `http://<ip du serveur docker>:<port>/admin`, `<port>` étant le port publié du conteneur (`1880` dans le docker-compose.yaml fourni, à adapter si vous le publiez sur un autre port, `80` par exemple).
 
 
 ## Configuration
@@ -103,16 +110,19 @@ UniFi Protect n'est pas lu à intervalle : ses changements arrivent en temps ré
 
 ### Photos des caméras
 
-La photo actuelle d'une caméra est disponible sur `http://<ip du serveur docker>:1880/snapshot/cam_<mac>` (image JPEG, 1280 pixels de large par défaut, `?w=` de 320 à 1920). C'est UniFi Protect qui la fournit, demandée avec la même session et le même certificat épinglé que les lectures. Il n'y a ni flux vidéo, ni image dans MQTT.
+La photo actuelle d'une caméra est disponible sur `http://<ip du serveur docker>:<port>/snapshot/cam_<mac>` (`<port>` : le port publié du conteneur), en image JPEG. C'est UniFi Protect qui la fournit, demandée avec le même certificat épinglé et le même échange de clés que les lectures. Il n'y a ni flux vidéo, ni image dans MQTT.
 
+* **API officielle** (avec `DKNR_UNIFI_API_KEY`) : la photo est demandée à l'API officielle de Protect avec la clé, sans la session du compte local. Avec `?w=` au-dessus de 640 (c'est le cas par défaut), elle est en haute qualité, à la pleine résolution de la caméra ; avec `?w=` de 640 ou moins, c'est la petite image de Protect. Elle n'est pas redimensionnée à la largeur demandée. Si l'API officielle refuse la clé ou ne connaît pas la caméra (`401`, `403`, `404`), la photo est demandée à l'API interne et l'erreur est écrite une fois dans le journal.
+* **API interne** (sans clé) : la photo est demandée avec la session du compte local. Protect ignore la largeur demandée et rend sa petite image (640 × 360 environ pour une caméra 16/9).
+* **Largeur** : `?w=` de 320 à 1920, 1280 par défaut.
 * **Cache** : une photo est gardée 3 secondes par caméra et par largeur, et une seule demande à la fois part vers Protect pour une caméra : la rafraîchir plus souvent ne sert à rien.
-* **DKNR_PUBLIC_URL** : adresse de ce serveur vue par votre domotique, sans `/` final (par exemple `http://192.168.1.10:1880`). Si elle est donnée, chaque entité de chaque caméra contient le champ `snapshot` avec l'adresse complète de sa photo dans la discovery DKNR (pas dans celle de Home Assistant).
+* **DKNR_PUBLIC_URL** : adresse de ce serveur vue par votre domotique, avec le port publié du conteneur et sans `/` final (par exemple `http://192.168.1.10:1880`, ou `http://192.168.1.10` sur le port 80). Si elle est donnée, chaque entité de chaque caméra contient le champ `snapshot` avec l'adresse complète de sa photo dans la discovery DKNR (pas dans celle de Home Assistant).
 * **DKNR_SNAPSHOT_TOKEN** : si elle est donnée, la photo n'est rendue qu'avec l'en-tête `Authorization: Bearer <jeton>`, sinon la réponse est `401`. Sans jeton, toute machine du réseau local qui connaît l'adresse peut voir la photo.
 * **Réponses** : `404` pour une caméra inconnue, `503` quand Protect n'est pas encore lu, est en défaut ou refuse la photo (caméra déconnectée par exemple).
-* **Droits** : la photo demande à Protect le droit de voir les images de la caméra. Le rôle *Lecture seule* de Protect permet de voir les caméras en direct dans son interface et devrait suffire ; si la réponse est toujours `503` avec une erreur `HTTP 403` dans le journal, ce droit manque au compte.
+* **Droits** : la photo demande à Protect le droit de voir les images de la caméra, au compte local pour l'API interne, au compte qui a créé la clé pour l'API officielle. Le rôle *Lecture seule* de Protect permet de voir les caméras en direct dans son interface et devrait suffire ; si la réponse est toujours `503` avec une erreur `HTTP 403` dans le journal, ce droit manque au compte.
 * **Caméras tierces** : pour une caméra ONVIF ajoutée à Protect (Reolink par exemple), la photo dépend de ce que Protect sait en tirer ; si Protect n'en donne pas, la réponse est `503`.
 
-La page **Etat** indique si les photos sont annoncées (`DKNR_PUBLIC_URL` donnée) et protégées par jeton.
+La page **Etat** indique si les photos sont annoncées (`DKNR_PUBLIC_URL` donnée), protégées par jeton et demandées à l'API officielle (`DKNR_UNIFI_API_KEY` donnée, jamais la clé elle-même). Le statut du nœud `snapshot` dans l'éditeur montre la taille de la dernière photo et l'API qui l'a fournie.
 
 
 ## MQTT
@@ -148,7 +158,8 @@ Seules les entités réellement fournies par les consoles sont publiées.
 ## Sécurité
 
 * Le projet ne fait que des lectures et n'ouvre aucun port vers les consoles.
-* Les mots de passe des comptes UniFi ne sont lus que dans les variables d'environnement, ils ne sont jamais enregistrés ni affichés. La session (cookie) reste en mémoire.
+* Les mots de passe des comptes UniFi et la clé d'API Protect ne sont lus que dans les variables d'environnement, ils ne sont jamais enregistrés ni affichés. La session (cookie) reste en mémoire.
+* La clé d'API Protect est une clé fixe, valable jusqu'à sa révocation dans Protect : réservez-la à ce projet et révoquez-la si elle a pu être vue.
 * Une connexion refusée met en pause les suivantes (1 minute, doublée à chaque refus jusqu'à 15 minutes), pour ne pas faire bloquer le compte par la console.
 * L'échange de clés hybride X25519MLKEM768 protège la session contre un déchiffrement futur par un ordinateur quantique, si la console l'accepte. Les certificats des consoles restent signés de façon classique ; l'épinglage de l'empreinte évite de dépendre d'une autorité de certification.
 * Le tableau de bord de ce projet n'est pas protégé par mot de passe : ne l'exposez pas en dehors de votre réseau local.
