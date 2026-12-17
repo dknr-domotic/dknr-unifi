@@ -114,7 +114,7 @@ La photo actuelle d'une caméra est disponible sur `http://<ip du serveur docker
 
 * **API officielle** (avec `DKNR_UNIFI_API_KEY`) : la photo est demandée à l'API officielle de Protect avec la clé, sans la session du compte local. Avec `?w=` au-dessus de 640 (c'est le cas par défaut), elle est en haute qualité, à la pleine résolution de la caméra ; avec `?w=` de 640 ou moins, c'est la petite image de Protect. Elle n'est pas redimensionnée à la largeur demandée. Si l'API officielle refuse la clé ou ne connaît pas la caméra (`401`, `403`, `404`), la photo est demandée à l'API interne et l'erreur est écrite une fois dans le journal.
 * **API interne** (sans clé) : la photo est demandée avec la session du compte local. Protect ignore la largeur demandée et rend sa petite image (640 × 360 environ pour une caméra 16/9).
-* **Largeur** : `?w=` de 320 à 1920, 1280 par défaut.
+* **Largeur** : `?w=` de 320 à 1920, 640 par défaut.
 * **Cache** : une photo est gardée 3 secondes par caméra et par largeur, et une seule demande à la fois part vers Protect pour une caméra : la rafraîchir plus souvent ne sert à rien.
 * **DKNR_PUBLIC_URL** : adresse de ce serveur vue par votre domotique, avec le port publié du conteneur et sans `/` final (par exemple `http://192.168.1.10:1880`, ou `http://192.168.1.10` sur le port 80). Si elle est donnée, chaque entité de chaque caméra contient le champ `snapshot` avec l'adresse complète de sa photo dans la discovery DKNR (pas dans celle de Home Assistant).
 * **DKNR_SNAPSHOT_TOKEN** : si elle est donnée, la photo n'est rendue qu'avec l'en-tête `Authorization: Bearer <jeton>`, sinon la réponse est `401`. Sans jeton, toute machine du réseau local qui connaît l'adresse peut voir la photo.
