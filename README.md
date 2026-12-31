@@ -84,6 +84,21 @@ Utilisez le fichier docker-compose.yaml à la racine du dépôt en fournissant l
 
 Le tableau de bord est disponible sur `http://<ip du serveur docker>:<port>/` et l'éditeur Node-RED sur `http://<ip du serveur docker>:<port>/admin`, `<port>` étant le port publié du conteneur (`1880` dans le docker-compose.yaml fourni, à adapter si vous le publiez sur un autre port, `80` par exemple).
 
+### Connexion au broker MQTT
+
+La connexion se règle dans la page **Configurer** du tableau de bord. Elle peut aussi venir de la stack, avec ces variables facultatives :
+
+| Variable | Rôle |
+|---|---|
+| **DKNR_MQTT_HOST** | adresse du broker |
+| **DKNR_MQTT_PORT** | port du broker |
+| **DKNR_MQTT_USERNAME** | utilisateur |
+| **DKNR_MQTT_PASSWORD** | mot de passe |
+
+* Une variable renseignée remplace, à chaque démarrage, la valeur de la page **Configurer**, qui indique alors ce qui vient de la stack. Une variable vide ou absente ne change rien.
+* Sur une installation neuve, **DKNR_MQTT_HOST** suffit à activer la connexion. Sinon, la case **Activation** de la page **Configurer** garde la main.
+* Si une variable est retirée, la dernière valeur reste enregistrée.
+
 
 ## Configuration
 

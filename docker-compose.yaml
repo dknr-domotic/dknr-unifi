@@ -9,6 +9,11 @@
 # - DKNR_PUBLIC_URL (camera photos announced in discovery, ex: http://192.168.1.10:<published port of the container>)
 # - DKNR_SNAPSHOT_TOKEN (token required to read the camera photos)
 # - DKNR_UNIFI_API_KEY (Protect API key of the console: camera photos in high quality)
+# Optional MQTT broker settings, when set they win over the "Configurer" page:
+# - DKNR_MQTT_HOST
+# - DKNR_MQTT_PORT
+# - DKNR_MQTT_USERNAME
+# - DKNR_MQTT_PASSWORD
 #
 name: DKNRUniFi
 
@@ -27,6 +32,10 @@ services:
       DKNR_USERNAME: ${DKNR_USERNAME}
       DKNR_PASSWORD: ${DKNR_PASSWORD}
       DKNR_SECRET: ${DKNR_SECRET}
+      DKNR_MQTT_HOST: ${DKNR_MQTT_HOST:-}
+      DKNR_MQTT_PORT: ${DKNR_MQTT_PORT:-}
+      DKNR_MQTT_USERNAME: ${DKNR_MQTT_USERNAME:-}
+      DKNR_MQTT_PASSWORD: ${DKNR_MQTT_PASSWORD:-}
       DKNR_UNIFI_HOST: ${DKNR_UNIFI_HOST}
       DKNR_UNIFI_USERNAME: ${DKNR_UNIFI_USERNAME}
       DKNR_UNIFI_PASSWORD: ${DKNR_UNIFI_PASSWORD}
